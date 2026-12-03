@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>무안공항 활성화 예산 지출내역 | 취재N</title>
-<meta name="description" content="무안공항 활성화 사업 2024~2026년 지출내역 전체와 정부광고 집행내역 대조 결과. 취재N 정리.">
+<meta name="description" content="무안공항 활성화 사업 2024~2026년 지출내역 전체와 정부광고 집행내역 대조 결과. '통합이전' 명시 지출 비중 33.1%→89.8%, 네이버 맘카페 배너 1,188만 원. 취재N 정리.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
@@ -25,101 +25,233 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans KR",s
 .wrap{max-width:1120px;margin:0 auto;padding:28px 16px 64px}
 header .kicker{color:var(--accent);font-weight:700;font-size:13px;letter-spacing:.04em}
 h1{font-size:clamp(22px,4vw,32px);line-height:1.3;margin:6px 0 8px}
-.lede{color:var(--muted);margin:0 0 16px;max-width:760px}
-.notice{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--accent);padding:12px 14px;border-radius:6px;margin:0 0 18px}
-.notice summary{cursor:pointer;font-weight:700}
-.notice ul{margin:8px 0 0;padding-left:18px;color:var(--muted);font-size:14px}
-.check{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:13px;margin:0 0 20px}
+.lede{color:var(--muted);margin:0 0 6px;max-width:820px}
+.lede strong{color:var(--ink)}
+.lede2{color:var(--muted);font-size:13.5px;margin:0 0 4px;max-width:860px}
+.dlrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:13px;margin:10px 0 0;color:var(--muted)}
+.dlrow a{color:var(--accent);font-weight:700;text-decoration:none;border:1px solid var(--accent);border-radius:999px;padding:4px 12px}
+.dlrow a:hover{background:var(--accent-soft)}
+
+/* 핵심 쟁점 3카드 */
+.issues{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0 4px}
+.issue{position:relative;display:block;text-align:left;width:100%;background:var(--paper);color:var(--ink);font:inherit;
+  border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:10px;padding:14px 16px 42px;cursor:pointer;
+  transition:transform .14s ease, box-shadow .14s ease, border-color .14s ease}
+.issue:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.10);border-color:var(--accent)}
+.issue:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.issue .no{font-size:11.5px;font-weight:700;color:var(--accent);letter-spacing:.06em}
+.issue h2{font-size:15.5px;line-height:1.4;margin:3px 0 8px;font-weight:700}
+.steps{display:flex;align-items:flex-end;gap:8px;flex-wrap:wrap}
+.steps .st{display:flex;flex-direction:column;line-height:1.1}
+.steps .st b{font-size:clamp(18px,2.3vw,23px);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.steps .st i{font-style:normal;font-size:11px;color:var(--muted);margin-top:4px}
+.steps .ar{color:var(--accent);font-weight:700;font-size:15px;padding-bottom:15px}
+.issue .sub{font-size:12.5px;color:var(--muted);margin-top:8px}
+.issue .go{position:absolute;left:16px;bottom:12px;font-size:12.5px;font-weight:700;color:var(--accent)}
+.issue .go::after{content:" →"}
+
+.notice{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--accent);padding:11px 14px;border-radius:6px;margin:16px 0 18px}
+.notice summary{cursor:pointer;font-weight:700;font-size:14px}
+.notice ul{margin:10px 0 0;padding-left:18px;color:var(--muted);font-size:13.5px}
+.notice li{margin:5px 0}
+.check{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:13px;margin:0 0 18px}
 .badge{display:inline-flex;align-items:center;gap:4px;padding:2px 8px;border-radius:999px;font-size:12px;background:var(--chip);color:var(--ink);white-space:nowrap}
 .badge.ok{background:#e3f1e5;color:#1d5e2b}
 .badge.bad{background:var(--accent-soft);color:var(--accent)}
 @media (prefers-color-scheme: dark){.badge.ok{background:#1f3324;color:#8fd19e}}
-.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:18px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 12px}
+.cards.two{grid-template-columns:repeat(2,1fr)}
 .card{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
 .card .k{font-size:12px;color:var(--muted)}
 .card .v{font-size:20px;font-weight:700;margin-top:2px;font-variant-numeric:tabular-nums}
 .card .s{font-size:12px;color:var(--muted)}
 .years{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:14px;margin-bottom:18px}
-.years h2{font-size:15px;margin:0 0 10px}
-.yrow{display:grid;grid-template-columns:56px 1fr 140px;gap:10px;align-items:center;margin:8px 0;font-size:13px}
+.years h2{font-size:15px;margin:0 0 2px}
+.years .hint{font-size:12px;color:var(--muted);margin:0 0 10px}
+.yrow{display:grid;grid-template-columns:56px 1fr 190px;gap:10px;align-items:center;margin:8px 0;font-size:13px;border-radius:6px;padding:2px 4px;cursor:pointer}
+.yrow:hover,.yrow:focus-visible{background:var(--bg);outline:none}
 .bar{display:flex;height:18px;border-radius:4px;overflow:hidden;background:var(--chip)}
 .bar span{display:block;height:100%}
 .legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--muted);margin-top:10px}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
-.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:10px;margin-bottom:10px;position:sticky;top:0;z-index:5}
+
+/* 칩 + 필터 */
+.stickybar{position:sticky;top:0;z-index:6;background:var(--bg);padding:8px 0 2px;margin:0 0 2px}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 8px}
+.chip{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:13px;line-height:1.3;padding:7px 12px;border-radius:999px;
+  border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.chip b{font-variant-numeric:tabular-nums}
+.chip .amt{font-size:11.5px;color:var(--muted);font-weight:400}
+.chip.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.chip.on .amt{color:var(--paper);opacity:.75}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.chipnote{font-size:12px;color:var(--muted);margin:0 0 8px}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:10px;margin-bottom:10px}
 select,input[type=search]{font:inherit;font-size:14px;padding:7px 9px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
 input[type=search]{flex:1;min-width:160px}
 label.tg{font-size:13px;color:var(--muted);display:flex;gap:5px;align-items:center}
 button{font:inherit;font-size:13px;padding:7px 12px;border-radius:6px;border:1px solid var(--ink);background:var(--ink);color:var(--paper);cursor:pointer}
+button.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+button.ghost:hover{border-color:var(--accent);color:var(--accent)}
 .count{font-size:13px;color:var(--muted);margin:6px 2px 8px}
+.count b{color:var(--ink)}
+.mhint{display:none}
+
+/* 표 */
 table{width:100%;border-collapse:collapse;background:var(--paper);border:1px solid var(--line);border-radius:8px;font-size:14px}
 th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
-th{font-size:12px;color:var(--muted);font-weight:500;background:var(--chip)}
-td:nth-child(1),td:nth-child(2){white-space:nowrap}
-td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+th{font-size:12px;color:var(--muted);font-weight:500;background:var(--chip);white-space:nowrap}
+td.c-date,td.c-year,td.c-dept{white-space:nowrap}
+td.num,.c-amt,.c-budget,.c-rate{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 tr.dup td{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--c6)}
-tr.dup td.flags{text-decoration:none}
+tr.dup td.c-flag{text-decoration:none}
 .cat{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}
 .gbtn{border:none;background:var(--accent-soft);color:var(--accent);padding:2px 8px;border-radius:999px;font-size:12px;cursor:pointer}
+.gbtn[aria-expanded=true]{background:var(--accent);color:#fff}
 tr.gd td{background:var(--bg);font-size:13px}
 .gd dl{display:grid;grid-template-columns:max-content 1fr;gap:2px 12px;margin:0}
 .gd dt{color:var(--muted)}
 footer{margin-top:28px;font-size:13px;color:var(--muted)}
 footer a{color:inherit}
+footer code{font-size:12px}
+
 @media (max-width:760px){
-  .cards{grid-template-columns:repeat(2,1fr)}
-  .yrow{grid-template-columns:44px 1fr;}
-  .yrow .t{grid-column:2}
+  .wrap{padding:20px 12px 48px}
+  h1{font-size:21px}
+  .issues{grid-template-columns:1fr;gap:10px;margin-top:16px}
+  .issue{padding:12px 14px 38px}
+  .issue h2{font-size:15px}
+  .steps .st b{font-size:20px}
+  .cards,.cards.two{grid-template-columns:repeat(2,1fr)}
+  .stickybar{position:static;padding-top:0}
+  .controls{gap:8px;padding:10px}
+  .controls select{flex:1 1 calc(50% - 4px);min-width:0}
+  .controls input[type=search]{flex:1 1 100%}
+  .controls button{flex:1 1 100%}
+  label.tg{flex:1 1 auto}
+  .mhint{display:block;font-size:12px;color:var(--muted);margin:0 2px 8px}
+  .years{padding:12px}
+  .yrow{grid-template-columns:40px 1fr;gap:4px 10px}
+  .yrow .t{grid-column:1 / -1;font-size:12px}
+  /* 표 → 카드형 리스트 */
+  table{background:transparent;border:none;border-radius:0;display:block;font-size:14px}
   thead{display:none}
-  table,tbody,tr,td{display:block;width:100%}
-  tr{border-bottom:1px solid var(--line);padding:8px 4px}
-  td{border:none;padding:2px 8px}
-  td.num{text-align:left;font-weight:700}
-  td[data-l]::before{content:attr(data-l)" ";color:var(--muted);font-size:12px}
+  tbody{display:block}
+  tr{display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 10px;background:var(--paper);
+     border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:0 0 8px}
+  td{display:block;border:none;padding:0;text-align:left;white-space:normal}
+  .c-date,.c-year{order:1;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+  .c-amt{order:2;margin-left:auto;font-weight:700;text-align:right}
+  .c-main{order:3;flex:0 0 100%;font-weight:600;line-height:1.5;margin:2px 0 0;word-break:keep-all}
+  .c-dept,.c-org,.c-stat,.c-biz,.c-budget,.c-rate{order:4;font-size:12px;color:var(--muted);text-align:left;font-weight:400}
+  .c-budget::before{content:"예산 ";font-size:11px;opacity:.8}
+  .c-rate::before{content:"집행률 ";font-size:11px;opacity:.8}
+  .c-dept::before{content:"부서 ";font-size:11px;opacity:.8}
+  .c-stat::before{content:"통계목 ";font-size:11px;opacity:.8}
+  .c-org::before{content:"기관 ";font-size:11px;opacity:.8}
+  .c-biz{flex:0 0 100%;margin-top:2px}
+  .c-flag{order:5;flex:0 0 100%;margin-top:7px}
+  tr.dup{opacity:.72}
+  tr.dup td{text-decoration:none}
+  tr.dup .c-main{text-decoration:line-through;text-decoration-color:var(--c6)}
+  tr.gd{display:block;background:var(--bg);border-style:dashed}
+  tr.gd td{display:block;white-space:normal}
+  .gd dl{grid-template-columns:1fr;gap:0}
+  .gd dt{font-size:11px;margin-top:6px}
 }
-.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 18px}
-.tab{background:var(--paper);color:var(--ink);border:1px solid var(--line)}
-.tab.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+
+@media (prefers-reduced-motion: reduce){ *{transition:none !important} }
 </style>
 </head>
 <body>
 <div class="wrap">
 <header>
-  <div class="kicker">취재N 데이터 공개</div>
+  <div class="kicker">취재N 데이터 공개 · 무안공항 활성화 예산</div>
   <h1 id="title">전남광주 공항 예산 전수조사 2023~2026</h1>
-  <p class="lede">전남광주통합특별시(구 전라남도·광주광역시)의 공항 관련 예산을 세 갈래로 공개합니다. 탭을 골라 보세요.</p>
-<nav class="tabs" role="tablist">
-  <button class="tab on" data-t="t1" role="tab">무안공항 활성화 건별 지출 2024~2026</button>
-  <button class="tab" data-t="t2" role="tab">공항 관련 사업 연간 집계 2023~2026</button>
-  <button class="tab" data-t="t3" role="tab">2026 건별 지급명령 509건(e-호조)</button>
-</nav>
+  <p class="lede">무안공항 '활성화' 예산은 <strong>공항을 살리는 데</strong> 쓰였을까요. 세 가지 쟁점부터 보십시오. 카드를 누르면 그 지출만 바로 걸러 보여 드립니다.</p>
+  <p class="lede2" id="lede2"></p>
+
+  <section class="issues" aria-label="핵심 쟁점 3가지">
+    <button type="button" class="issue" data-preset="unif" aria-label="통합이전 홍보 비중 급증 내역 보기">
+      <div class="no">쟁점 ①</div>
+      <h2>통합이전 홍보 비중 급증</h2>
+      <div class="steps">
+        <span class="st"><b id="c1a">33.1%</b><i>2024</i></span>
+        <span class="ar">→</span>
+        <span class="st"><b id="c1b">78.0%</b><i>2025</i></span>
+        <span class="ar">→</span>
+        <span class="st"><b id="c1c">89.8%</b><i>2026</i></span>
+      </div>
+      <div class="sub">운항이 멈춘 사이, 예산은 '광주 민간·군공항 이전' 홍보로 옮겨 갔습니다.</div>
+      <span class="go">이 내역 보기</span>
+    </button>
+    <button type="button" class="issue" data-preset="promo" aria-label="무안공항 자체 홍보비 급감 내역 보기">
+      <div class="no">쟁점 ②</div>
+      <h2>무안공항 자체 홍보비 급감</h2>
+      <div class="steps">
+        <span class="st"><b id="c2a">1억 5,559만 원</b><i>2024</i></span>
+        <span class="ar">→</span>
+        <span class="st"><b id="c2b">16만 5,000원</b><i>2026 (현황판 1건)</i></span>
+      </div>
+      <div class="sub" id="c2sub">2년 만에 99.9% 줄었습니다.</div>
+      <span class="go">이 내역 보기</span>
+    </button>
+    <button type="button" class="issue" data-preset="cafe" aria-label="네이버 맘카페 배너 4건 내역 보기">
+      <div class="no">쟁점 ③</div>
+      <h2>네이버 맘카페 배너 4개월</h2>
+      <div class="steps">
+        <span class="st"><b id="c3v">1,188만 원</b><i>월 297만 원 × 4회</i></span>
+      </div>
+      <div class="sub" id="c3sub">게재 카페는 비공개. 정부광고 시스템(GOAD) 자료와 금액·기간이 일치합니다.</div>
+      <span class="go">이 4건 보기</span>
+    </button>
+  </section>
+
+  <div class="dlrow">
+    <a href="전남광주_공항예산_전수조사_2023_2026.xlsx" download>⬇ 전체 자료 엑셀 내려받기</a>
+    <span>원자료 CSV는 저장소 data 폴더에 있습니다.</span>
+  </div>
+
+  <details class="notice">
+    <summary>읽기 전에 확인해 주세요 (자료 읽는 법·주의사항)</summary>
+    <ul id="notes"></ul>
+  </details>
+
+  <nav class="tabs" role="tablist" aria-label="자료 탭">
+    <button class="tab on" data-t="t1" role="tab" aria-selected="true">무안공항 활성화 건별 지출 2024~2026</button>
+    <button class="tab" data-t="t2" role="tab" aria-selected="false">공항 관련 사업 연간 집계 2023~2026</button>
+    <button class="tab" data-t="t3" role="tab" aria-selected="false">2026 건별 지급명령 509건(e-호조)</button>
+  </nav>
 </header>
+
 <section id="t1" class="pane">
-
-<details class="notice" open>
-  <summary>읽기 전에 확인해 주세요</summary>
-  <ul id="notes"></ul>
-</details>
-<div class="check" id="check"></div>
-
-<div class="cards" id="cards"></div>
 
 <section class="years">
   <h2>연도별 지출과 분류</h2>
+  <p class="hint">막대를 누르면 그 해 지출만 표에 남습니다. 빨간색이 적요에 '통합이전'이 찍힌 지출입니다.</p>
   <div id="years"></div>
   <div class="legend" id="legend"></div>
 </section>
 
-<div class="controls">
-  <select id="fy" aria-label="회계연도"></select>
-  <select id="dept" aria-label="부서"></select>
-  <select id="cat" aria-label="분류"></select>
-  <input type="search" id="q" placeholder="적요 검색 (예: 홍보비, 나라미디어, 현수막)" aria-label="적요 검색">
-  <label class="tg"><input type="checkbox" id="showdup"> 중복 행 보기</label>
-  <label class="tg"><input type="checkbox" id="goadonly"> GOAD 대조 건만</label>
-  <button id="dl">CSV 내려받기</button>
+<div class="check" id="check"></div>
+
+<div class="stickybar">
+  <div class="chips" id="chips" role="group" aria-label="쟁점별 바로 보기"></div>
+  <div class="controls">
+    <select id="fy" aria-label="회계연도"></select>
+    <select id="dept" aria-label="부서"></select>
+    <select id="cat" aria-label="분류"></select>
+    <input type="search" id="q" placeholder="적요 검색 (예: 홍보비, 나라미디어, 현수막)" aria-label="적요 검색">
+    <label class="tg"><input type="checkbox" id="showdup"> 중복 행 보기</label>
+    <label class="tg"><input type="checkbox" id="goadonly"> GOAD 대조 건만</label>
+    <button id="dl">CSV 내려받기</button>
+    <button id="reset" class="ghost" type="button">필터 초기화</button>
+  </div>
 </div>
-<div class="count" id="count"></div>
+<div class="count" id="count" aria-live="polite"></div>
+<p class="mhint">휴대폰에서는 각 지출이 카드로 표시됩니다. 오른쪽 위 금액이 지출액입니다.</p>
+<div class="cards" id="cards"></div>
 <table>
   <thead><tr><th>지급일자</th><th>부서</th><th>지급내역(적요)</th><th>통계목</th><th class="num">지출액(원)</th><th>분류·표시</th></tr></thead>
   <tbody id="tb"></tbody>
@@ -128,15 +260,19 @@ footer a{color:inherit}
 
 <section id="t2" class="pane" hidden>
   <p class="lede">지방재정365 세부사업별 세출현황 연간 집계입니다. 2026년은 12월 2일 기준 진행 중 수치입니다. '참고' 분류는 무안공항 외 도내 공항·도정 홍보 사업입니다.</p>
+  <div class="chips" id="a_chips" role="group" aria-label="사업별 바로 보기"></div>
   <div class="controls"><select id="a_cls" aria-label="분류"></select><select id="a_yr" aria-label="연도"></select><input type="search" id="a_q" placeholder="사업명 검색" aria-label="사업명 검색"></div>
+  <div class="count" id="a_count" aria-live="polite"></div>
   <table><thead><tr><th>연도</th><th>기관</th><th>세부사업명</th><th class="num">예산현액(원)</th><th class="num">지출액(원)</th><th class="num">집행률</th></tr></thead><tbody id="a_tb"></tbody></table>
 </section>
 
 <section id="t3" class="pane" hidden>
   <p class="lede">전남광주통합특별시 e-호조에서 2026년 1월 1일~12월 3일 세부사업명에 '공항'이 들어간 지급명령 전체입니다. 적요는 시스템 표시 단계에서 약 35자로 잘려 있고, 같은 날 같은 금액이 여러 줄인 경우는 출장자별 기재 등으로 원자료 그대로 두었습니다. 지방재정365 누계와 합계가 다를 수 있습니다(무안공항 활성화 추진 차이 39,520,290원, 원인 확인 중).</p>
-  <div class="cards" id="e_cards"></div>
+  <div class="chips" id="e_chips" role="group" aria-label="사업·키워드별 바로 보기"></div>
+  <p class="chipnote">'시외버스 운행'은 2026년 지급명령에 없어 연간 집계(탭2)에만 나옵니다.</p>
+  <div class="cards two" id="e_cards"></div>
   <div class="controls"><select id="e_biz" aria-label="세부사업"></select><select id="e_stat" aria-label="통계목"></select><input type="search" id="e_q" placeholder="적요 검색 (예: 통합이전, 여수, 참사)" aria-label="적요 검색"><button id="e_dl">CSV 내려받기</button></div>
-  <div class="count" id="e_count"></div>
+  <div class="count" id="e_count" aria-live="polite"></div>
   <table><thead><tr><th>지급명령일자</th><th>세부사업명</th><th>적요</th><th>통계목</th><th class="num">금액(원)</th></tr></thead><tbody id="e_tb"></tbody></table>
 </section>
 
@@ -151,20 +287,50 @@ footer a{color:inherit}
 <script src="data/data2.js"></script>
 <script>
 (function(){
-const D = window.DATA;
+const D = window.DATA; if(!D) return;
 const CATC = {"'통합이전' 명시":'var(--c1)',"'통합' 표기":'var(--c2)','군공항 관련(본지 분류)':'var(--c3)','무안공항 홍보':'var(--c4)','추진단 운영':'var(--c5)','적요 가림·용도 불분명':'var(--c6)','기타':'var(--c7)'};
-const won = n => n.toLocaleString('ko-KR');
-const man = n => { const e=Math.floor(n/1e8), m=Math.round((n%1e8)/1e4); return (e?e+'억':'')+(m?m.toLocaleString('ko-KR')+'만':'')+' 원'; };
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const goad = Object.fromEntries((D.goad||[]).map(g => [g['대조ID'], g]));
+const won = n => Number(n).toLocaleString('ko-KR');
+function man(n){
+  n = Math.round(Number(n)||0);
+  if(!n) return '0원';
+  const e = Math.floor(n/1e8), m = Math.floor((n%1e8)/1e4), k = n%1e4;
+  let s = '';
+  if(e) s += e.toLocaleString('ko-KR')+'억';
+  if(m) s += (s?' ':'')+m.toLocaleString('ko-KR')+'만';
+  if(k) s += (s?' ':'')+k.toLocaleString('ko-KR')+'원';
+  else if(s) s += ' 원';
+  return s;
+}
+const goadById = Object.fromEntries((D.goad||[]).map(g => [g['대조ID'], g]));
+const MATCH = new Set((D.goad||[]).filter(g => g['판정']==='대조 일치').map(g => g['대조ID']));
+const S = D.summary || {};
+const years = Object.keys(S).sort();
+const pctUnif = y => { const s=S[y]; const t=s&&s['중복 제외 합계']; return t ? s['분류별']["'통합이전' 명시"]/t*100 : 0; };
 
 if (D.meta && D.meta.title) $('title').textContent = D.meta.title;
-(D.meta.notes||[]).forEach(n => { const li=document.createElement('li'); li.textContent=n; $('notes').appendChild(li); });
-$('src').textContent = '자료: ' + (D.meta.source||'') + ' · ' + (D.meta.retrieved||'');
+(D.meta && D.meta.notes || []).forEach(n => { const li=document.createElement('li'); li.textContent=n; $('notes').appendChild(li); });
+$('src').textContent = '자료: ' + ((D.meta&&D.meta.source)||'') + ' · ' + ((D.meta&&D.meta.retrieved)||'');
 
-// 기사 수치 대조
-const s25 = D.summary['2025'];
+// 핵심 쟁점 카드 수치 (요약·원자료에서 직접 계산)
+let tot3=0, unif3=0;
+years.forEach(y => { tot3 += S[y]['중복 제외 합계']; unif3 += S[y]['분류별']["'통합이전' 명시"]; });
+$('lede2').textContent = `2024~2026년 '무안공항 활성화 추진' 지출은 중복을 빼고 ${man(tot3)}. 그중 ${man(unif3)}(${(unif3/tot3*100).toFixed(1)}%)이 적요에 '통합이전'이 찍힌 지출입니다.`;
+if (years.includes('2024')) $('c1a').textContent = pctUnif('2024').toFixed(1)+'%';
+if (years.includes('2025')) $('c1b').textContent = pctUnif('2025').toFixed(1)+'%';
+if (years.includes('2026')) $('c1c').textContent = pctUnif('2026').toFixed(1)+'%';
+const p24 = S['2024'] && S['2024']['분류별']['무안공항 홍보'], p26 = S['2026'] && S['2026']['분류별']['무안공항 홍보'];
+if (p24) $('c2a').textContent = man(p24);
+if (p26 != null) $('c2b').textContent = man(p26);
+if (p24 && p26 != null) $('c2sub').textContent = `2년 만에 ${(100-p26/p24*100).toFixed(1)}% 줄었습니다. 2026년에는 현황판 1건뿐입니다.`;
+const cafeRows = D.rows.filter(r => MATCH.has(r['GOAD대조']));
+const cafeSum = cafeRows.reduce((a,r) => a+Number(r['지출액']), 0);
+if (cafeSum) $('c3v').textContent = man(cafeSum);
+if (cafeRows.length) $('c3sub').textContent = `${cafeRows.length}건 모두 (주)나라미디어 지급(월 297만 원). 게재 카페는 공개되지 않았고, 정부광고 시스템(GOAD) 자료와 금액·게재 기간·지급 순서가 일치합니다.`;
+
+// 2025 기사 수치 대조
+const s25 = S['2025'];
 if (s25){
   const c = s25['분류별'];
   const a = c["'통합이전' 명시"], b = a + c["'통합' 표기"] + c['군공항 관련(본지 분류)'], t = s25['중복 제외 합계'];
@@ -175,15 +341,18 @@ if (s25){
    <span class="badge ${D.check2025?'ok':'bad'}">${D.check2025?'기사 수치와 일치':'기사 수치와 불일치'}</span>`;
 }
 
-// 연도 막대
-const years = Object.keys(D.summary).sort();
-const maxT = Math.max(...years.map(y => D.summary[y]['중복 제외 합계']));
+// 연도 막대 (누르면 그 해만)
+const maxT = Math.max(...years.map(y => S[y]['중복 제외 합계']));
 years.forEach(y => {
-  const s = D.summary[y], t = s['중복 제외 합계'];
+  const s = S[y], t = s['중복 제외 합계'];
   const segs = D.cats.map(c => s['분류별'][c] > 0 ? `<span title="${esc(c)} ${won(s['분류별'][c])}원" style="width:${s['분류별'][c]/maxT*100}%;background:${CATC[c]}"></span>` : '').join('');
-  const tg = s['분류별']["'통합이전' 명시"];
-  const div = document.createElement('div'); div.className = 'yrow';
-  div.innerHTML = `<strong>${y}</strong><div class="bar">${segs}</div><div class="t">${man(t)} · '통합이전' 명시 ${(tg/t*100).toFixed(1)}%</div>`;
+  const div = document.createElement('div'); div.className='yrow'; div.tabIndex=0; div.dataset.y=y;
+  div.setAttribute('role','button');
+  div.setAttribute('aria-label', y+'년 지출만 보기');
+  div.innerHTML = `<strong>${y}</strong><div class="bar">${segs}</div><div class="t">${man(t)} · '통합이전' 명시 ${pctUnif(y).toFixed(1)}%</div>`;
+  const act = () => { $('fy').value = y; curMatch=false; render(); };
+  div.addEventListener('click', act);
+  div.addEventListener('keydown', e => { if(e.key==='Enter'||e.key===' '){ e.preventDefault(); act(); } });
   $('years').appendChild(div);
 });
 $('legend').innerHTML = D.cats.map(c => `<span><i style="background:${CATC[c]}"></i>${esc(c)}</span>`).join('');
@@ -193,41 +362,85 @@ const opt = (el, vals, all) => { el.innerHTML = `<option value="">${all}</option
 opt($('fy'), years.slice().reverse(), '전체 연도');
 opt($('dept'), [...new Set(D.rows.map(r => r['부서명']))].sort(), '전체 부서');
 opt($('cat'), D.cats, '전체 분류');
-try { const st = JSON.parse(localStorage.getItem('muanF')||'{}'); ['fy','dept','cat','q'].forEach(k => { if (st[k] != null) $(k).value = st[k]; }); } catch(e){}
+
+let curMatch = false;
+try { const st = JSON.parse(localStorage.getItem('muanF')||'{}'); ['fy','dept','cat','q'].forEach(k => { if (st[k] != null) $(k).value = st[k]; }); curMatch = !!st.match; } catch(e){}
+
+// 원클릭 쟁점 칩
+const baseRows = D.rows.filter(r => !r['중복표시']);
+const PRESETS = [
+  {id:'all',   lab:'전체 보기',            f:{}},
+  {id:'unif',  lab:'통합이전 홍보만',       f:{cat:"'통합이전' 명시"}},
+  {id:'cafe',  lab:'맘카페 배너',           f:{match:true}},
+  {id:'promo', lab:'무안공항 자체 홍보',     f:{cat:'무안공항 홍보'}},
+  {id:'blind', lab:'적요 가림·용도 불분명',  f:{cat:'적요 가림·용도 불분명'}}
+];
+const hitPreset = (r,f) => (!f.cat || r['분류']===f.cat) && (!f.match || MATCH.has(r['GOAD대조']));
+PRESETS.forEach(p => {
+  const rs = baseRows.filter(r => hitPreset(r, p.f));
+  const sum = rs.reduce((a,r) => a+Number(r['지출액']), 0);
+  const b = document.createElement('button');
+  b.type='button'; b.className='chip'; b.dataset.p=p.id;
+  b.innerHTML = `${esc(p.lab)} <b>${rs.length}건</b>` + (sum ? `<span class="amt">${man(sum)}</span>` : '');
+  b.setAttribute('aria-pressed','false');
+  b.addEventListener('click', () => applyPreset(p.id));
+  $('chips').appendChild(b);
+});
+function applyPreset(id){
+  const p = PRESETS.find(x => x.id===id) || PRESETS[0];
+  $('fy').value=''; $('dept').value=''; $('q').value='';
+  $('cat').value = p.f.cat || '';
+  $('showdup').checked = false; $('goadonly').checked = false;
+  curMatch = !!p.f.match;
+  render();
+}
+function syncChips(){
+  const on = {fy:$('fy').value, dept:$('dept').value, q:$('q').value.trim(), showdup:$('showdup').checked, goad:$('goadonly').checked, match:curMatch};
+  document.querySelectorAll('#chips .chip').forEach(el => {
+    const p = PRESETS.find(x => x.id===el.dataset.p);
+    if (!p) return;
+    const active = !on.fy && !on.dept && !on.q && !on.showdup && !on.goad && $('cat').value===(p.f.cat||'') && on.match===!!p.f.match;
+    el.classList.toggle('on', active);
+    el.setAttribute('aria-pressed', active ? 'true':'false');
+  });
+}
 
 let cur = [];
 function render(){
-  const f = {fy:$('fy').value, dept:$('dept').value, cat:$('cat').value, q:$('q').value.trim()};
+  const f = {fy:$('fy').value, dept:$('dept').value, cat:$('cat').value, q:$('q').value.trim(), showdup:$('showdup').checked, goad:$('goadonly').checked, match:curMatch};
   try { localStorage.setItem('muanF', JSON.stringify(f)); } catch(e){}
   const showdup = $('showdup').checked, gonly = $('goadonly').checked;
   cur = D.rows.filter(r => (!f.fy || String(r['회계연도'])===f.fy) && (!f.dept || r['부서명']===f.dept)
      && (!f.cat || r['분류']===f.cat) && (!f.q || r['지급내역'].includes(f.q))
-     && (showdup || !r['중복표시']) && (!gonly || r['GOAD대조']));
+     && (showdup || !r['중복표시']) && (!gonly || r['GOAD대조']) && (!f.match || MATCH.has(r['GOAD대조'])));
   const live = cur.filter(r => !r['중복표시']);
   const tot = live.reduce((a,r) => a + Number(r['지출액']), 0);
   const tg = live.filter(r => r['분류']==="'통합이전' 명시").reduce((a,r) => a + Number(r['지출액']), 0);
   const tgb = live.filter(r => ["'통합이전' 명시","'통합' 표기",'군공항 관련(본지 분류)'].includes(r['분류'])).reduce((a,r) => a + Number(r['지출액']), 0);
   const dupn = cur.length - live.length;
+  $('count').innerHTML = `<b>${cur.length.toLocaleString()}행</b> 표시 · 합계 <b>${man(tot)}</b>` + (showdup ? ' (중복 표시 행 포함, 회색 취소선)' : '');
   $('cards').innerHTML = `
    <div class="card"><div class="k">고른 지출(중복 제외)</div><div class="v">${live.length.toLocaleString()}건</div><div class="s">${dupn?`중복 표시 ${dupn}행은 합계에서 뺌`:'&nbsp;'}</div></div>
    <div class="card"><div class="k">합계</div><div class="v">${man(tot)}</div><div class="s">${won(tot)}원</div></div>
    <div class="card"><div class="k">'통합이전' 명시</div><div class="v">${man(tg)}</div><div class="s">${tot?(tg/tot*100).toFixed(1):0}%</div></div>
    <div class="card"><div class="k">'통합' 표기·군공항 관련 포함</div><div class="v">${man(tgb)}</div><div class="s">${tot?(tgb/tot*100).toFixed(1):0}%</div></div>`;
-  $('count').textContent = `${cur.length.toLocaleString()}행 표시` + (showdup ? ' (중복 표시 행 포함, 회색 취소선)' : '');
   $('tb').innerHTML = cur.map((r,i) => {
     const g = r['GOAD대조'];
     const flags = `<span class="badge"><span class="cat" style="background:${CATC[r['분류']]}"></span>${esc(r['분류'])}</span>`
       + (r['중복표시'] ? ` <span class="badge bad">${esc(r['중복표시'])}</span>` : '')
-      + (g ? ` <button class="gbtn" data-i="${i}" aria-expanded="false">GOAD ${esc(goad[g]?goad[g]['판정']:'')}</button>` : '');
+      + (g ? ` <button class="gbtn" data-i="${i}" aria-expanded="false">GOAD ${esc(goadById[g]?goadById[g]['판정']:'')} · 자세히</button>` : '');
     const ds = String(r['지급일자']); const dt = ds.slice(0,4)+'.'+ds.slice(4,6)+'.'+ds.slice(6,8);
-    return `<tr class="${r['중복표시']?'dup':''}" id="r${i}"><td data-l="지급일자">${dt}</td><td data-l="부서">${esc(r['부서명'])}</td><td>${esc(r['지급내역'])}</td><td data-l="통계목">${esc(r['통계목'])}</td><td class="num">${won(Number(r['지출액']))}</td><td class="flags">${flags}</td></tr>`;
+    return `<tr class="${r['중복표시']?'dup':''}" id="r${i}"><td class="c-date">${dt}</td><td class="c-dept" data-l="부서">${esc(r['부서명'])}</td><td class="c-main">${esc(r['지급내역'])}</td><td class="c-stat" data-l="통계목">${esc(r['통계목'])}</td><td class="num c-amt">${won(Number(r['지출액']))}</td><td class="c-flag flags">${flags}</td></tr>`;
   }).join('');
+  syncChips();
 }
+function renderClosed(){ document.querySelectorAll('tr.gd').forEach(x=>x.remove()); }
+
 document.addEventListener('click', e => {
   const b = e.target.closest('.gbtn'); if (!b) return;
   const tr = document.getElementById('r'+b.dataset.i), nx = tr.nextElementSibling;
   if (nx && nx.classList.contains('gd')) { nx.remove(); b.setAttribute('aria-expanded','false'); return; }
-  const g = goad[cur[b.dataset.i]['GOAD대조']];
+  const g = goadById[cur[b.dataset.i]['GOAD대조']];
   const row = document.createElement('tr'); row.className = 'gd';
   row.innerHTML = `<td colspan="6"><dl>
     <dt>판정</dt><dd>${esc(g['판정'])}</dd><dt>GOAD 광고명</dt><dd>${esc(g['GOAD 광고명'])}</dd>
@@ -236,46 +449,113 @@ document.addEventListener('click', e => {
     <dt>근거</dt><dd>${esc(g['근거'])}</dd></dl></td>`;
   tr.after(row); b.setAttribute('aria-expanded','true');
 });
-['fy','dept','cat','showdup','goadonly'].forEach(k => $(k).addEventListener('change', render));
-$('q').addEventListener('input', render);
+['fy','dept','cat','showdup','goadonly'].forEach(k => $(k).addEventListener('change', () => { renderClosed(); render(); }));
+$('q').addEventListener('input', () => { renderClosed(); render(); });
+$('reset').addEventListener('click', () => { applyPreset('all'); $('q').value=''; render(); });
 $('dl').addEventListener('click', () => {
   const cols = ['회계연도','지급일자','부서명','지급내역','편성목','통계목','지출액','중복표시','분류','GOAD대조'];
   const q = v => '"' + String(v).replace(/"/g,'""') + '"';
-  const csv = '﻿' + cols.join(',') + '\n' + cur.map(r => cols.map(c => q(r[c])).join(',')).join('\n');
+  const csv = '\ufeff' + cols.join(',') + '\n' + cur.map(r => cols.map(c => q(r[c])).join(',')).join('\n');
   const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv],{type:'text/csv'}));
   a.download = 'muan_airport_spending_filtered.csv'; a.click();
 });
 render();
+
+// 쟁점 카드 → 탭1 필터
+document.querySelectorAll('.issue').forEach(b => b.addEventListener('click', () => {
+  if (window.MUAN_TAB) window.MUAN_TAB('t1');
+  applyPreset(b.dataset.preset);
+  const target = document.getElementById('chips');
+  if (target) target.scrollIntoView({behavior:'smooth', block:'center'});
+}));
+window.MUAN_PRESET = applyPreset;
 })();
 </script>
 <script>
 (function(){
 const D2=window.DATA2; if(!D2) return;
-const $=id=>document.getElementById(id), won=n=>Number(n).toLocaleString('ko-KR');
+const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{
-  document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x===b));
-  document.querySelectorAll('.pane').forEach(p=>p.hidden=p.id!==b.dataset.t);
-  try{localStorage.setItem('muanTab',b.dataset.t)}catch(e){}
-}));
-try{const t=localStorage.getItem('muanTab'); if(t){const b=document.querySelector('.tab[data-t="'+t+'"]'); if(b) b.click();}}catch(e){}
+const won=n=>Number(n).toLocaleString('ko-KR');
+function man(n){
+  n=Math.round(Number(n)||0); if(!n) return '0원';
+  const e=Math.floor(n/1e8), m=Math.floor((n%1e8)/1e4), k=n%1e4; let s='';
+  if(e) s+=e.toLocaleString('ko-KR')+'억';
+  if(m) s+=(s?' ':'')+m.toLocaleString('ko-KR')+'만';
+  if(k) s+=(s?' ':'')+k.toLocaleString('ko-KR')+'원'; else if(s) s+=' 원';
+  return s;
+}
+
+// 탭
+function goTab(id){
+  document.querySelectorAll('.tab').forEach(x=>{const on=x.dataset.t===id;x.classList.toggle('on',on);x.setAttribute('aria-selected',on?'true':'false');});
+  document.querySelectorAll('.pane').forEach(p=>p.hidden=p.id!==id);
+  try{localStorage.setItem('muanTab',id)}catch(e){}
+}
+window.MUAN_TAB = goTab;
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>goTab(b.dataset.t)));
+try{const t=localStorage.getItem('muanTab'); if(t) goTab(t);}catch(e){}
+
+const A=D2.annual||[];
 const opt=(el,v,all)=>{el.innerHTML='<option value="">'+all+'</option>'+v.map(x=>'<option>'+esc(x)+'</option>').join('')};
-const A=D2.annual; opt($('a_cls'),[...new Set(A.map(r=>r['분류']))],'전체 분류'); opt($('a_yr'),[...new Set(A.map(r=>r['연도']))].sort().reverse(),'전체 연도');
-function ra(){const c=$('a_cls').value,y=$('a_yr').value,q=$('a_q').value.trim();
- $('a_tb').innerHTML=A.filter(r=>(!c||r['분류']===c)&&(!y||r['연도']===y)&&(!q||r['세부사업명'].includes(q))).sort((a,b)=>b['연도'].localeCompare(a['연도'])||b['지출액']-a['지출액'])
- .map(r=>'<tr><td data-l="연도">'+r['연도']+'</td><td data-l="기관">'+esc(r['기관'])+'</td><td>'+esc(r['세부사업명'])+'</td><td class="num">'+won(r['예산현액'])+'</td><td class="num">'+won(r['지출액'])+'</td><td class="num">'+(r['집행률']*100).toFixed(1)+'%</td></tr>').join('');}
+opt($('a_cls'),[...new Set(A.map(r=>r['분류']))],'전체 분류');
+opt($('a_yr'),[...new Set(A.map(r=>r['연도']))].sort().reverse(),'전체 연도');
+
+let aKw='';
+const A_PRESETS=[{id:'all',lab:'전체'},{id:'sp',lab:'특산물판매점',kw:'특산물'},{id:'bus',lab:'시외버스 운행',kw:'시외버스'},{id:'gg',lab:'군공항(광주)',kw:'군공항'},{id:'mu',lab:'무안공항',kw:'무안공항'}];
+A_PRESETS.forEach(p=>{
+  const rs = p.kw ? A.filter(r=>r['세부사업명'].includes(p.kw)) : A;
+  const sum = rs.reduce((a,r)=>a+Number(r['지출액']),0);
+  const b=document.createElement('button'); b.type='button'; b.className='chip'; b.dataset.p=p.id;
+  b.innerHTML=`${esc(p.lab)} <b>${rs.length}건</b><span class="amt">${man(sum)}</span>`;
+  b.addEventListener('click',()=>{aKw=p.kw||'';ra();});
+  $('a_chips').appendChild(b);
+});
+function syncA(){
+  document.querySelectorAll('#a_chips .chip').forEach(el=>{const p=A_PRESETS.find(x=>x.id===el.dataset.p);el.classList.toggle('on',(p.kw||'')===aKw);});
+}
+function ra(){
+  const c=$('a_cls').value,y=$('a_yr').value,q=$('a_q').value.trim();
+  const rows=A.filter(r=>(!c||r['분류']===c)&&(!y||r['연도']===y)&&(!q||r['세부사업명'].includes(q))&&(!aKw||r['세부사업명'].includes(aKw)))
+   .sort((a,b)=>b['연도'].localeCompare(a['연도'])||b['지출액']-a['지출액']);
+  const t=rows.reduce((a,r)=>a+Number(r['지출액']),0);
+  $('a_count').innerHTML=`<b>${rows.length}건</b> 표시 · 지출 합계 <b>${man(t)}</b>`;
+  $('a_tb').innerHTML=rows.map(r=>'<tr><td class="c-year">'+r['연도']+'</td><td class="c-org" data-l="기관">'+esc(r['기관'])+'</td><td class="c-main">'+esc(r['세부사업명'])+'</td><td class="num c-budget">'+won(r['예산현액'])+'</td><td class="num c-amt">'+won(r['지출액'])+'</td><td class="num c-rate">'+(r['집행률']*100).toFixed(1)+'%</td></tr>').join('');
+  syncA();
+}
 ['a_cls','a_yr'].forEach(k=>$(k).addEventListener('change',ra)); $('a_q').addEventListener('input',ra); ra();
-const E=D2.ehojo; opt($('e_biz'),[...new Set(E.map(r=>r['세부사업명']))].sort(),'전체 사업'); opt($('e_stat'),[...new Set(E.map(r=>r['통계목']))].sort(),'전체 통계목');
+
+const E=D2.ehojo||[];
+opt($('e_biz'),[...new Set(E.map(r=>r['세부사업명']))].sort(),'전체 사업');
+opt($('e_stat'),[...new Set(E.map(r=>r['통계목']))].sort(),'전체 통계목');
+let eKw='', eScope='any';
+const E_PRESETS=[{id:'all',lab:'전체'},{id:'sp',lab:'특산물판매점',kw:'특산물',scope:'any'},{id:'gg',lab:'군공항이전',kw:'군공항',scope:'적요'},{id:'unif',lab:'통합이전',kw:'통합이전',scope:'적요'},{id:'mu',lab:'무안공항',kw:'무안공항',scope:'적요'},{id:'ys',lab:'여수',kw:'여수',scope:'적요'},{id:'sa',lab:'참사',kw:'참사',scope:'적요'}];
+const hitE=(r,p)=>!p.kw || (p.scope==='적요' ? r['적요'] : (r['적요']+' '+r['세부사업명'])).includes(p.kw);
+E_PRESETS.forEach(p=>{
+  const rs=E.filter(r=>hitE(r,p));
+  const b=document.createElement('button'); b.type='button'; b.className='chip'; b.dataset.p=p.id;
+  b.innerHTML=`${esc(p.lab)} <b>${rs.length}건</b>`;
+  b.title = p.kw ? (p.scope==='적요'?'적요에 "'+p.kw+'" 포함':'적요·사업명에 "'+p.kw+'" 포함') : '';
+  b.addEventListener('click',()=>{eKw=p.kw||'';eScope=p.scope||'any';re();});
+  $('e_chips').appendChild(b);
+});
+function syncE(){
+  document.querySelectorAll('#e_chips .chip').forEach(el=>{const p=E_PRESETS.find(x=>x.id===el.dataset.p);el.classList.toggle('on',(p.kw||'')===eKw&&(!p.kw||(p.scope||'any')===eScope));});
+}
 let cur=[];
-function re(){const b=$('e_biz').value,st=$('e_stat').value,q=$('e_q').value.trim();
- cur=E.filter(r=>(!b||r['세부사업명']===b)&&(!st||r['통계목']===st)&&(!q||r['적요'].includes(q))).sort((a,c)=>c['지급명령일자'].localeCompare(a['지급명령일자']));
- const t=cur.reduce((a,r)=>a+r['지출액'],0);
- $('e_cards').innerHTML='<div class="card"><div class="k">고른 지급명령</div><div class="v">'+cur.length+'건</div></div><div class="card"><div class="k">합계</div><div class="v">'+won(t)+'원</div></div>';
- $('e_count').textContent=cur.length+'건 표시';
- $('e_tb').innerHTML=cur.map(r=>{const d=r['지급명령일자'];return '<tr><td data-l="일자">'+d.slice(0,4)+'.'+d.slice(4,6)+'.'+d.slice(6)+'</td><td data-l="사업">'+esc(r['세부사업명'])+'</td><td>'+esc(r['적요'])+'</td><td data-l="통계목">'+esc(r['통계목'])+'</td><td class="num">'+won(r['지출액'])+'</td></tr>'}).join('');}
+function re(){
+  const b=$('e_biz').value,st=$('e_stat').value,q=$('e_q').value.trim();
+  cur=E.filter(r=>(!b||r['세부사업명']===b)&&(!st||r['통계목']===st)&&(!q||r['적요'].includes(q))&&hitE(r,{kw:eKw,scope:eScope}))
+   .sort((a,c)=>c['지급명령일자'].localeCompare(a['지급명령일자']));
+  const t=cur.reduce((a,r)=>a+r['지출액'],0);
+  $('e_cards').innerHTML='<div class="card"><div class="k">고른 지급명령</div><div class="v">'+cur.length.toLocaleString()+'건</div></div><div class="card"><div class="k">합계</div><div class="v">'+man(t)+'</div><div class="s">'+won(t)+'원</div></div>';
+  $('e_count').innerHTML='<b>'+cur.length.toLocaleString()+'건</b> 표시 · 합계 <b>'+man(t)+'</b>';
+  $('e_tb').innerHTML=cur.map(r=>{const d=r['지급명령일자'];return '<tr><td class="c-date">'+d.slice(0,4)+'.'+d.slice(4,6)+'.'+d.slice(6)+'</td><td class="c-biz">'+esc(r['세부사업명'])+'</td><td class="c-main">'+esc(r['적요'])+'</td><td class="c-stat" data-l="통계목">'+esc(r['통계목'])+'</td><td class="num c-amt">'+won(r['지출액'])+'</td></tr>'}).join('');
+  syncE();
+}
 ['e_biz','e_stat'].forEach(k=>$(k).addEventListener('change',re)); $('e_q').addEventListener('input',re); re();
 $('e_dl').addEventListener('click',()=>{const cols=['부서명','세부사업명','통계목','지급명령일자','적요','지출액','지급명령번호'];const q=v=>'"'+String(v).replace(/"/g,'""')+'"';
- const csv='﻿'+cols.join(',')+'\n'+cur.map(r=>cols.map(c=>q(r[c])).join(',')).join('\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='ehojo_2026_filtered.csv';a.click();});
+ const csv='\ufeff'+cols.join(',')+'\n'+cur.map(r=>cols.map(c=>q(r[c])).join(',')).join('\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='ehojo_2026_filtered.csv';a.click();});
 })();
 </script>
 </body>
