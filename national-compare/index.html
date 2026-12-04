@@ -187,8 +187,9 @@ input[type=search],input[type=text],input[type=checkbox],textarea,select,[conten
   .c-tri::before{content:"대조 ";font-size:11px;opacity:.8}
   .c-board{order:5;flex:0 0 100%;font-size:12.8px;color:var(--muted);margin-top:2px}
   .c-board::before{content:"공개 ";font-size:11px;opacity:.8}
-  .c-flag{order:6;flex:0 0 100%;margin-top:7px}
-  .flags{max-width:none}
+  .c-flag{order:6;flex:0 0 100%;margin-top:7px;display:flex;align-items:center;gap:6px}
+  .flags{max-width:none;flex:1}
+  .c-flag .chev{margin-left:auto}
   tr.gd{display:block;background:var(--bg);border:1px dashed var(--line);border-radius:10px;padding:0;margin:-4px 0 10px}
   tr.gd td{display:block;padding:12px 13px}
   .gd dl{grid-template-columns:1fr;gap:2px}
