@@ -170,11 +170,33 @@ footer code{font-size:12px}
   .gd dt{font-size:11px;margin-top:6px}
 }
 
+/* 취재N 저작권 표시 · 무단 전재 금지 */
+body{-webkit-user-select:none;-moz-user-select:none;user-select:none;-webkit-touch-callout:none}
+input[type=search],input[type=text],input[type=checkbox],textarea,select,[contenteditable="true"]{-webkit-user-select:text;user-select:text}
+.wm{position:fixed;inset:0;z-index:0;pointer-events:none;-webkit-user-select:none;user-select:none;
+  background-repeat:repeat;background-size:360px 240px;
+  background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='240'%3E%3Ctext x='180' y='124' text-anchor='middle' font-family='Noto Sans KR,sans-serif' font-size='24' font-weight='700' fill='%23767670' fill-opacity='0.085' transform='rotate(-24 180 124)'%3E%EC%B7%A8%EC%9E%ACN%20%C2%B7%20reportn.co.kr%3C/text%3E%3C/svg%3E")}
+.wrap{position:relative;z-index:1}
+.crbar{display:flex;flex-wrap:wrap;align-items:center;gap:3px 12px;background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:6px;padding:8px 12px;margin:0 0 16px;font-size:12.5px;line-height:1.55;color:var(--muted)}
+.crbar .who{font-weight:800;color:var(--ink);letter-spacing:.03em;white-space:nowrap}
+.crnotice{font-size:12.5px;line-height:1.65;color:var(--muted);margin:6px 0 14px}
+.crnotice b{color:var(--accent)}
+.crfoot{margin:0 0 12px;padding:12px 14px;background:var(--paper);border:1px solid var(--line);border-radius:8px;
+  font-size:12.5px;line-height:1.7;color:var(--muted)}
+.crfoot .mk{display:block;font-weight:800;color:var(--ink);letter-spacing:.03em;margin-bottom:2px}
+@media print{.wm{display:none}}
+
 @media (prefers-reduced-motion: reduce){ *{transition:none !important} }
 </style>
 </head>
 <body>
+<div class="wm" aria-hidden="true"></div>
 <div class="wrap">
+<div class="crbar" role="note">
+  <span class="who">© 취재N · reportn.co.kr</span>
+  <span>© 취재N (reportn.co.kr) · 본 취재 자료 및 가공 데이터의 무단 전재·재배포·상업적 이용을 금합니다.</span>
+</div>
 <header>
   <div class="kicker">취재N 데이터 공개 · 무안공항 활성화 예산</div>
   <h1 id="title">전남광주 공항 예산 전수조사 2023~2026</h1>
@@ -221,6 +243,7 @@ footer code{font-size:12px}
     <a href="전남광주_공항예산_전수조사_2023_2026.xlsx" download>⬇ 전체 자료 엑셀 내려받기</a>
     <span>원자료 CSV는 저장소 data 폴더에 있습니다.</span>
   </div>
+  <p class="crnotice"><b>© 취재N (reportn.co.kr)</b> · 위 엑셀·CSV 원자료와 가공 데이터의 무단 전재·재배포·상업적 이용을 금합니다. 인용 시 출처 ‘취재N(reportn.co.kr)’을 밝혀 주십시오.</p>
 
   <details class="notice">
     <summary>읽기 전에 확인해 주세요 (자료 읽는 법·주의사항)</summary>
@@ -235,6 +258,8 @@ footer code{font-size:12px}
 </header>
 
 <section id="t1" class="pane">
+
+<p class="crnotice"><b>© 취재N (reportn.co.kr)</b> · 아래 표와 지출 내역의 무단 전재·재배포·상업적 이용을 금합니다.</p>
 
 <section class="years">
   <h2>연도별 지출과 분류</h2>
@@ -269,6 +294,7 @@ footer code{font-size:12px}
 
 <section id="t2" class="pane" hidden>
   <p class="lede">지방재정365 세부사업별 세출현황 연간 집계입니다. 2026년은 12월 2일 기준 진행 중 수치입니다. '참고' 분류는 무안공항 외 도내 공항·도정 홍보 사업입니다.</p>
+  <p class="crnotice"><b>© 취재N (reportn.co.kr)</b> · 아래 표와 집계 데이터의 무단 전재·재배포·상업적 이용을 금합니다.</p>
   <div class="chips" id="a_chips" role="group" aria-label="사업별 바로 보기"></div>
   <div class="controls"><select id="a_cls" aria-label="분류"></select><select id="a_yr" aria-label="연도"></select><input type="search" id="a_q" placeholder="사업명 검색" aria-label="사업명 검색"></div>
   <div class="count" id="a_count" aria-live="polite"></div>
@@ -279,6 +305,7 @@ footer code{font-size:12px}
   <p class="lede">전남광주통합특별시 e-호조에서 2026년 1월 1일~12월 3일 세부사업명에 '공항'이 들어간 지급명령 전체입니다. 적요는 시스템 표시 단계에서 약 35자로 잘려 있고, 같은 날 같은 금액이 여러 줄인 경우는 출장자별 기재 등으로 원자료 그대로 두었습니다. 지방재정365 누계와 합계가 다를 수 있습니다(무안공항 활성화 추진 차이 39,520,290원, 원인 확인 중).</p>
   <div class="chips" id="e_chips" role="group" aria-label="사업·키워드별 바로 보기"></div>
   <p class="chipnote">'시외버스 운행'은 2026년 지급명령에 없어 연간 집계(탭2)에만 나옵니다.</p>
+  <p class="crnotice"><b>© 취재N (reportn.co.kr)</b> · 아래 표와 지급명령 데이터의 무단 전재·재배포·상업적 이용을 금합니다.</p>
   <div class="cards two" id="e_cards"></div>
   <div class="controls"><select id="e_biz" aria-label="세부사업"></select><select id="e_stat" aria-label="통계목"></select><input type="search" id="e_q" placeholder="적요 검색 (예: 통합이전, 여수, 참사)" aria-label="적요 검색"><button id="e_dl">CSV 내려받기</button></div>
   <div class="count" id="e_count" aria-live="polite"></div>
@@ -286,6 +313,10 @@ footer code{font-size:12px}
 </section>
 
 <footer>
+  <div class="crfoot">
+    <span class="mk">© 취재N (reportn.co.kr)</span>
+    본 취재 자료 및 가공 데이터의 무단 전재·재배포·상업적 이용을 금합니다. 인용·인용 보도 시 출처 ‘취재N(reportn.co.kr)’을 밝혀 주십시오.
+  </div>
   <p><a href="전남광주_공항예산_전수조사_2023_2026.xlsx" download>전체 자료 엑셀 내려받기</a> · 원자료 CSV는 저장소 data 폴더에 있습니다.</p>
   <p id="src"></p>
   <p>분류 규칙과 정리 과정은 저장소의 <code>prepare_data.py</code>와 README에 있습니다. 원자료 행은 지우지 않았고, 수정 이력은 커밋으로 남습니다. 오류 제보: 취재N</p>
@@ -565,6 +596,24 @@ function re(){
 ['e_biz','e_stat'].forEach(k=>$(k).addEventListener('change',re)); $('e_q').addEventListener('input',re); re();
 $('e_dl').addEventListener('click',()=>{const cols=['부서명','세부사업명','통계목','지급명령일자','적요','지출액','지급명령번호'];const q=v=>'"'+String(v).replace(/"/g,'""')+'"';
  const csv='\ufeff'+cols.join(',')+'\n'+cur.map(r=>cols.map(c=>q(r[c])).join(',')).join('\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='ehojo_2026_filtered.csv';a.click();});
+})();
+</script>
+<script>
+/* 취재N: 본문 드래그·우클릭 복사 방지 (검색 입력창·링크·버튼은 정상 동작) */
+(function(){
+  var OK = 'input,textarea,select,button,a,[contenteditable="true"]';
+  document.addEventListener('contextmenu', function(e){
+    var t = e.target && e.target.closest ? e.target.closest(OK) : null;
+    if (!t) e.preventDefault();
+  });
+  document.addEventListener('copy', function(e){
+    var t = e.target;
+    if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA')) return;
+    e.preventDefault();
+  });
+  document.addEventListener('dragstart', function(e){
+    if (e.target && e.target.tagName === 'IMG') e.preventDefault();
+  });
 })();
 </script>
 </body>

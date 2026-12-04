@@ -192,10 +192,36 @@
   }
   footer a{color:var(--navy);font-weight:800;text-decoration:none;border-bottom:1px solid #B9C4D2;}
   footer .sep{color:#C0C8D2;padding:0 6px;}
+
+  /* 취재N 저작권 표시 · 무단 전재 금지 */
+  body{-webkit-user-select:none;-moz-user-select:none;user-select:none;-webkit-touch-callout:none;}
+  input,textarea,select,[contenteditable="true"]{-webkit-user-select:text;user-select:text;}
+  .wm{position:fixed;inset:0;z-index:0;pointer-events:none;
+    background-repeat:repeat;background-size:360px 240px;
+    background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='240'%3E%3Ctext x='180' y='124' text-anchor='middle' font-family='Noto Sans KR,sans-serif' font-size='24' font-weight='700' fill='%23767670' fill-opacity='0.085' transform='rotate(-24 180 124)'%3E%EC%B7%A8%EC%9E%ACN%20%C2%B7%20reportn.co.kr%3C/text%3E%3C/svg%3E");}
+  .wrap{position:relative;z-index:1;}
+  .crbar{display:flex;flex-wrap:wrap;align-items:center;gap:3px 10px;
+    margin:16px 16px 0;padding:9px 13px;background:var(--paper);
+    border:1px solid var(--line);border-left:3px solid var(--red);border-radius:10px;
+    font-size:12.5px;line-height:1.6;color:#5C6570;}
+  .crbar .who{font-weight:800;color:var(--navy);letter-spacing:.03em;white-space:nowrap;}
+  .crnotice{margin:13px 0 0;padding-top:12px;border-top:1px dashed var(--line);
+    font-size:12.5px;line-height:1.65;color:#6A7480;}
+  .crnotice b{color:var(--navy);font-weight:800;}
+  .crfoot{margin:0 0 14px;padding:12px 14px;background:var(--paper);
+    border:1px solid var(--line);border-radius:12px;font-size:13px;line-height:1.7;color:#5C6570;text-align:left;}
+  .crfoot .mk{display:block;font-weight:800;color:var(--navy);letter-spacing:.03em;margin-bottom:3px;}
+  @media print{.wm{display:none;}}
 </style>
 </head>
 <body>
+<div class="wm" aria-hidden="true"></div>
 <div class="wrap">
+
+  <div class="crbar" role="note">
+    <span class="who">© 취재N · reportn.co.kr</span>
+    <span>© 취재N (reportn.co.kr) · 본 취재 자료 및 가공 데이터의 무단 전재·재배포·상업적 이용을 금합니다.</span>
+  </div>
 
   <header>
     <div class="eyebrow">
@@ -228,6 +254,7 @@
         <a class="data-act full" href="https://jian41123168-stack.github.io/muan-airport-budget/">전수 자료 공개 <span class="arw">→</span></a>
       </div>
       <p class="note">공항 예산 <b>2024~2026년 지출 282건(중복 제외 207건)</b>과 정부광고 집행 내역을 직접 검색하고 엑셀로 내려받으실 수 있습니다.</p>
+      <p class="crnotice"><b>© 취재N (reportn.co.kr)</b> · 위 원자료·가공 데이터의 무단 전재·재배포·상업적 이용을 금합니다. 인용 시 출처 ‘취재N(reportn.co.kr)’을 밝혀 주십시오.</p>
     </article>
 
     <article class="card">
@@ -247,10 +274,29 @@
   </main>
 
   <footer>
+    <div class="crfoot">
+      <span class="mk">© 취재N (reportn.co.kr)</span>
+      본 취재 자료 및 가공 데이터의 무단 전재·재배포·상업적 이용을 금합니다. 인용·인용 보도 시 출처 ‘취재N(reportn.co.kr)’을 밝혀 주십시오.
+    </div>
     <p><a href="https://www.reportn.co.kr">취재N</a><span class="sep">|</span>reportn.co.kr</p>
     <p>기사·영상·자료는 각 항목을 누르면 바로 열립니다.</p>
   </footer>
 
 </div>
+<script>
+/* 취재N: 본문 드래그·우클릭 복사 방지 (입력창·링크·버튼은 정상 동작) */
+(function(){
+  var OK = 'input,textarea,select,button,a,[contenteditable="true"]';
+  document.addEventListener('contextmenu', function(e){
+    var t = e.target && e.target.closest ? e.target.closest(OK) : null;
+    if (!t) e.preventDefault();
+  });
+  document.addEventListener('copy', function(e){
+    var t = e.target;
+    if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA')) return;
+    e.preventDefault();
+  });
+})();
+</script>
 </body>
 </html>
