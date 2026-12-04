@@ -78,8 +78,9 @@ th{font-size:12px;color:var(--muted);font-weight:500;background:var(--chip);whit
 tbody tr.row{cursor:pointer}
 tbody tr.row:hover{background:var(--bg)}
 tbody tr.row:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
-.c-name{min-width:150px}
+.c-name{min-width:172px;word-break:keep-all}
 .c-name .nm{font-weight:700}
+.c-name .tiny{white-space:nowrap}
 .c-name .dp{display:block;font-size:12px;color:var(--muted);margin-top:1px}
 .c-grade{white-space:nowrap}
 .g{display:inline-block;min-width:22px;text-align:center;font-weight:800;font-size:12.5px;padding:1px 6px;border-radius:5px;background:var(--chip)}
@@ -89,8 +90,9 @@ tbody tr.row:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
 .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .c-b{white-space:nowrap}
 .tiny{font-size:12px;color:var(--muted)}
-.flags{display:flex;flex-wrap:wrap;gap:4px;max-width:230px}
-.badge{display:inline-flex;align-items:center;padding:1px 7px;border-radius:999px;font-size:11.5px;background:var(--chip);color:var(--ink);white-space:nowrap}
+.flags{display:flex;flex-wrap:wrap;gap:4px;max-width:252px}
+.badge{display:inline-flex;align-items:center;padding:1px 6px;border-radius:999px;font-size:11px;background:var(--chip);color:var(--ink);white-space:nowrap}
+.badge.gray{color:var(--muted)}
 .badge.red{background:var(--accent-soft);color:var(--accent)}
 .badge.green{background:var(--ok-soft);color:var(--ok)}
 .badge.blue{background:var(--navy-soft);color:var(--navy)}
@@ -557,7 +559,7 @@ const ROWS = [
   grade:'B', budget:'3,310', budgetNote:'「공정한 인사관리」 = 인사업무추진 2,210 + 인력관리업무추진 1,100',
   board:'있음 · 정상 열람', boardNote:'2026-10-20 게시',
   q3b:'19건 2,064,700원', q3p:'건별 미조회', triad:'2자(예산서+게시판)',
-  tags:[],
+  tags:['none'],
   verdict:'B · 게시글 2026-10-20, 첨부 xlsx 정상 열람. 19건 2,064,700원(전부 카드). 건별 지출정보는 조회하지 않았습니다. 예산서 32쪽으로 편성액 3,310천원을 확인했습니다.',
   birth:'없음 — 19건에 ‘생일·생신’이 0건입니다.',
   press:'없음 — 19건 전부 인사·교육·후생·부서원 격려입니다.',
@@ -629,7 +631,7 @@ const ROWS = [
   grade:'B', budget:'미확인', budgetNote:'원본 미확인',
   board:'있음 · 7·8·9월', boardNote:'9월분은 ‘정정’ 파일로 교체 게시',
   q3b:'파일 단위 미확인', q3p:'미확인', triad:'월별 게시만',
-  tags:[],
+  tags:['none'],
   verdict:'B · 7월(2026-08-10)·8월(09-10)·9월(10-08) 월별 게시. 9월분을 ‘정정’ 파일로 교체 게시했고 사유는 확인되지 않았습니다. 파일 단위 집행내역은 확인하지 못했습니다.',
   birth:'확인 불가', press:'확인 불가', u50:'확인 불가',
   award:'미확인',
@@ -639,7 +641,7 @@ const ROWS = [
 }
 ];
 
-const TAGL = {triad:['3자 성립','green'], birth:['생일 현금','red'], press:['언론인 간담','red'], u50:['48만 원대','blue'], drm:['문서보안','red'], gap:['게시 누락','blue'], split:['분리 불가','blue'], rep48:['48만 원대 반복','red']};
+const TAGL = {triad:['3자 성립','green'], birth:['생일 현금','red'], press:['언론인 간담','red'], u50:['48만 원대','blue'], drm:['문서보안','red'], gap:['게시 누락','blue'], split:['분리 불가','blue'], rep48:['48만 원대 반복','red'], none:['특이사항 없음','gray']};
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
