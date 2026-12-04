@@ -137,6 +137,65 @@ tr.gd td{background:var(--bg);padding:14px 16px 18px;font-size:14px}
 .lb .stage img{max-width:100%;max-height:100%;object-fit:contain;-webkit-user-drag:none;background:#fff}
 .lb .cap{color:#cfcdc6;font-size:12.5px;padding:0 14px 14px;line-height:1.55;max-height:20vh;overflow:auto}
 
+/* 전남광주 인사정책관 10월 사용내역 16건 전수 */
+.jsum{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0 12px}
+.jsum .js{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:11px 13px}
+.jsum .lb{display:block;font-size:12px;color:var(--muted);margin-bottom:3px}
+.jsum .js b{display:block;font-size:19px;line-height:1.3;font-variant-numeric:tabular-nums;letter-spacing:-.02em;word-break:keep-all}
+.jsum .js i{display:block;font-style:normal;font-size:12.3px;color:var(--muted);margin-top:3px;line-height:1.5}
+.jsum .js.key{border-top:3px solid var(--accent)}
+.jsum .js.key b{color:var(--accent)}
+.jhl{background:var(--paper);border:1px solid var(--accent);border-left:6px solid var(--accent);border-radius:8px;padding:13px 16px;margin:0 0 14px}
+.jhl .no{font-size:11.5px;font-weight:800;color:var(--accent);letter-spacing:.06em}
+.jhl p{margin:5px 0 0}
+.jhl .t{font-size:16.5px;font-weight:700;line-height:1.45;word-break:keep-all}
+.jhl .d{font-size:14px;line-height:1.6;word-break:keep-all}
+.jhl .n{font-size:12.8px;color:var(--muted);line-height:1.65;word-break:keep-all}
+.jbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 9px}
+.jbar input{flex:1;min-width:190px;font:inherit;font-size:14px;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink)}
+.jbar .jcount{font-size:12.8px;color:var(--muted);white-space:nowrap}
+table.jt{width:100%;border-collapse:collapse;background:var(--paper);border:1px solid var(--line);font-size:14px}
+.jt th,.jt td{padding:8px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.jt thead th{font-size:12px;color:var(--muted);font-weight:500;background:var(--chip);white-space:nowrap}
+.jt td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
+.jt .tm{display:block;font-size:11.5px;color:var(--muted)}
+.jt td.amt{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:700}
+.jt td.ctr{text-align:center;white-space:nowrap}
+.jt td.pu{word-break:keep-all;min-width:215px}
+.jt td.pl{word-break:keep-all;min-width:118px}
+.jt td.bk{white-space:nowrap;color:var(--muted);font-size:13px}
+.jt .jw{font-weight:700}
+.jt .jw-mayor{color:var(--accent);font-weight:800}
+.jt tr.hl td{background:var(--accent-soft)}
+.jt tr.hl td.amt{color:var(--accent)}
+.jt tr.hl .tm{color:var(--accent)}
+.jnote{font-size:12.6px;color:var(--muted);line-height:1.7;margin:9px 0 0;word-break:keep-all}
+.stdbox{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--navy);border-radius:8px;padding:14px 16px;margin:18px 0 0}
+.stdbox h3{font-size:15.5px;margin:0 0 8px}
+.stdbox dl{display:grid;grid-template-columns:250px 1fr;gap:8px 16px;margin:0}
+.stdbox dt{font-weight:700;color:var(--navy);font-size:13.3px;line-height:1.55;word-break:keep-all}
+.stdbox dt .src{display:block;font-weight:400;color:var(--muted);font-size:11.8px}
+.stdbox dd{margin:0;font-size:13.5px;line-height:1.7;word-break:keep-all}
+.jump{color:var(--accent);font-weight:700;text-decoration:none}
+.jump:hover{text-decoration:underline}
+@media (max-width:900px){ .stdbox dl{grid-template-columns:1fr;gap:2px 0} .stdbox dt{margin-top:8px} .stdbox dd{margin:0 0 4px} }
+@media (max-width:760px){
+  .jsum{grid-template-columns:1fr 1fr;gap:8px}
+  .jsum .js b{font-size:16.5px}
+  .jhl{padding:12px 13px;border-left-width:5px}
+  .jhl .t{font-size:15px}
+  .jhl .d{font-size:13.5px}
+  .jt{display:block;border:none;background:transparent;font-size:14px}
+  .jt thead{display:none}
+  .jt tbody{display:block}
+  .jt tr{display:block;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:0 0 8px}
+  .jt tr.hl{border:1px solid var(--accent);border-left:5px solid var(--accent)}
+  .jt td{display:flex;gap:8px;border:none;padding:2px 0;text-align:left;white-space:normal;font-size:14px;min-width:0}
+  .jt td::before{content:attr(data-l);flex:0 0 56px;color:var(--muted);font-size:11.5px;padding-top:3px}
+  .jt td.amt,.jt td.ctr{text-align:left}
+  .jt td.pu,.jt td.pl{min-width:0}
+  .jt .tm{display:inline;margin-left:6px}
+}
 footer{margin-top:34px;font-size:13.5px;color:var(--muted)}
 footer a{color:inherit}
 footer h3{font-size:13.5px;color:var(--ink);margin:16px 0 4px}
@@ -256,7 +315,7 @@ input[type=search],input[type=text],input[type=checkbox],textarea,select,[conten
         <span class="vs">vs</span>
         <span class="st"><b>9만 원</b><i>대전 인사과 2건</i></span>
       </div>
-      <div class="sub">전남광주 470,000원은 3분기가 아니라 10월 사용분(지급 11-11)입니다. 3분기 인사부서 집행이 확인된 7곳 36건에서는 언론인 간담이 0건입니다.</div>
+      <div class="sub">전남광주 470,000원은 3분기가 아니라 10월 사용분(지급 11-11)입니다. 3분기 인사부서 집행이 확인된 7곳 36건에서는 언론인 간담이 0건입니다. 10월 16건 전체는 아래 ‘인사정책관 10월 사용내역 16건’ 절에 있습니다.</div>
       <span class="go">이 항목 보기</span>
     </button>
     <button type="button" class="issue" data-case="u50">
@@ -332,6 +391,69 @@ input[type=search],input[type=text],input[type=checkbox],textarea,select,[conten
   </tr></thead>
   <tbody id="tb"></tbody>
 </table>
+</section>
+
+<section id="jeonnam16" aria-labelledby="j16-h">
+<h2 class="sect" id="j16-h">전남광주 인사정책관, 2026년 10월 사용내역 16건 전수</h2>
+<p class="secthint">누리집 업무추진비 게시판 2026년 10월분(게시글 seq 322, 2026-11-10 게시)에 실린 사용내역 16건 전체입니다. 사용일시 순으로 옮겼고 사용자·집행목적·금액·대상 인원·장소·비목은 원자료 표기 그대로입니다. 원본 파일은 화면에 올리지 않고 이 표 안에서만 볼 수 있게 했습니다.</p>
+
+<div class="jsum" aria-label="10월 사용내역 요약">
+  <div class="js"><span class="lb">10월 전수</span><b>16건</b><i>합계 1,903,400원</i></div>
+  <div class="js"><span class="lb">시장 명의</span><b>5건 812,400원</b><i>전체의 42.7%</i></div>
+  <div class="js key"><span class="lb">언론인 기재</span><b>1건 470,000원</b><i>12명 · 1인 39,167원</i></div>
+  <div class="js"><span class="lb">언론인 건 제외</span><b>15건 1,433,400원</b><i>직원·기관 인사 업무 협의</i></div>
+</div>
+
+<div class="jhl">
+  <div class="no">10월 16건 가운데 언론인이 적힌 유일한 건</div>
+  <p class="t">2026년 10월 22일 20:02 · 사용자 시장 · 470,000원 · 12명</p>
+  <p class="d">집행목적 <b>「통합특별시 인사운영 등 의견수렴 언론인 관계자 간담」</b> · 장소 본향 · 비목 <b>인사포상업무추진</b></p>
+  <p class="n">시장 명의 5건 812,400원 가운데 이 한 건이 57.8%입니다. 나머지 4건 342,400원은 개방형 직위·교육훈련·계획인사교류 업무 협의입니다. 같은 16건 안에서 이 건의 비목은 인사·포상 시책(인사포상업무추진)으로 잡혀 있습니다. 사용 시각은 오후 8시 2분입니다.</p>
+</div>
+
+<div class="jbar">
+  <input type="search" id="j-q" placeholder="사용자·집행목적·장소·비목 검색 (예: 언론, 시장, 인사포상업무추진)" aria-label="10월 사용내역 검색">
+  <span class="jcount" id="j-count" aria-live="polite"></span>
+</div>
+
+<table class="jt" id="jt">
+  <thead><tr>
+    <th scope="col">사용자</th><th scope="col">사용일시</th><th scope="col">집행목적</th>
+    <th scope="col" class="amt">사용금액</th><th scope="col" class="ctr">대상</th><th scope="col">사용장소</th><th scope="col">비목</th>
+  </tr></thead>
+  <tbody>
+    <tr data-s="인사정책관 지방공무원 파견 관련 간담회비 집행 대원한우명가 인사포상업무추진"><td data-l="사용자"><span class="jw">인사정책관</span></td><td data-l="사용일시" class="dt">2026-10-08<span class="tm">12:31</span></td><td data-l="집행목적" class="pu">지방공무원 파견 관련 간담회비 집행</td><td data-l="사용금액" class="amt">380,000</td><td data-l="대상" class="ctr">20명</td><td data-l="사용장소" class="pl">대원한우명가</td><td data-l="비목" class="bk">인사포상업무추진</td></tr>
+    <tr data-s="행정부시장 임기제 공무원 채용 관련 업무 협의 간담회비 집행 군탁커피 시험관리"><td data-l="사용자"><span class="jw">행정부시장</span></td><td data-l="사용일시" class="dt">2026-10-12<span class="tm">13:11</span></td><td data-l="집행목적" class="pu">임기제 공무원 채용 관련 업무 협의 간담회비 집행</td><td data-l="사용금액" class="amt">31,600</td><td data-l="대상" class="ctr">5명</td><td data-l="사용장소" class="pl">군탁커피</td><td data-l="비목" class="bk">시험관리</td></tr>
+    <tr data-s="인사정책관 핵심리더과정 운영 관련 간담회비 집행 칠우대패삼겹 공무원교육실시"><td data-l="사용자"><span class="jw">인사정책관</span></td><td data-l="사용일시" class="dt">2026-10-13<span class="tm">12:30</span></td><td data-l="집행목적" class="pu">핵심리더과정 운영 관련 간담회비 집행</td><td data-l="사용금액" class="amt">118,000</td><td data-l="대상" class="ctr">7명</td><td data-l="사용장소" class="pl">칠우대패삼겹</td><td data-l="비목" class="bk">공무원교육실시</td></tr>
+    <tr data-s="행정부시장 공무직 채용 통합필기시험 추진 관련 업무협의 간담회 예향정 시험관리"><td data-l="사용자"><span class="jw">행정부시장</span></td><td data-l="사용일시" class="dt">2026-10-14<span class="tm">12:41</span></td><td data-l="집행목적" class="pu">공무직 채용 통합필기시험 추진 관련 업무협의 간담회</td><td data-l="사용금액" class="amt">47,000</td><td data-l="대상" class="ctr">4명</td><td data-l="사용장소" class="pl">예향정</td><td data-l="비목" class="bk">시험관리</td></tr>
+    <tr data-s="인사정책관 단기교육 운영 관련 간담회비 집행 주식회사 오렌지플 레파스 공무원교육실시"><td data-l="사용자"><span class="jw">인사정책관</span></td><td data-l="사용일시" class="dt">2026-10-15<span class="tm">13:00</span></td><td data-l="집행목적" class="pu">단기교육 운영 관련 간담회비 집행</td><td data-l="사용금액" class="amt">27,600</td><td data-l="대상" class="ctr">4명</td><td data-l="사용장소" class="pl">주식회사 오렌지플(레파스)</td><td data-l="비목" class="bk">공무원교육실시</td></tr>
+    <tr data-s="시장 개방형 직위 인사 관련 업무협의 간담회비 집행 해촌 인사포상업무추진"><td data-l="사용자"><span class="jw jw-mayor">시장</span></td><td data-l="사용일시" class="dt">2026-10-16<span class="tm">11:18</span></td><td data-l="집행목적" class="pu">개방형 직위 인사 관련 업무협의 간담회비 집행</td><td data-l="사용금액" class="amt">167,000</td><td data-l="대상" class="ctr">8명</td><td data-l="사용장소" class="pl">해촌</td><td data-l="비목" class="bk">인사포상업무추진</td></tr>
+    <tr data-s="시장 개방형 직위 인사 관련 업무협의 간담회비 집행 엠에프앤코 주식회사 인사포상업무추진"><td data-l="사용자"><span class="jw jw-mayor">시장</span></td><td data-l="사용일시" class="dt">2026-10-16<span class="tm">12:02</span></td><td data-l="집행목적" class="pu">개방형 직위 인사 관련 업무협의 간담회비 집행</td><td data-l="사용금액" class="amt">64,400</td><td data-l="대상" class="ctr">8명</td><td data-l="사용장소" class="pl">엠에프앤코 주식회사</td><td data-l="비목" class="bk">인사포상업무추진</td></tr>
+    <tr data-s="인사정책관 장기교육 관련 업무협의 간담회비 집행 포레스트오늘숲 인사포상업무추진"><td data-l="사용자"><span class="jw">인사정책관</span></td><td data-l="사용일시" class="dt">2026-10-16<span class="tm">12:18</span></td><td data-l="집행목적" class="pu">장기교육 관련 업무협의 간담회비 집행</td><td data-l="사용금액" class="amt">51,500</td><td data-l="대상" class="ctr">4명</td><td data-l="사용장소" class="pl">포레스트오늘숲</td><td data-l="비목" class="bk">인사포상업무추진</td></tr>
+    <tr data-s="인사정책관 통합특별시 인사 운영 관련 업무협의 간담회비 집행 광주북구장애인직업재활센터 이룸카페 인사포상업무추진"><td data-l="사용자"><span class="jw">인사정책관</span></td><td data-l="사용일시" class="dt">2026-10-20<span class="tm">16:28</span></td><td data-l="집행목적" class="pu">통합특별시 인사 운영 관련 업무협의 간담회비 집행</td><td data-l="사용금액" class="amt">49,000</td><td data-l="대상" class="ctr">14명</td><td data-l="사용장소" class="pl">광주북구장애인직업재활센터(이룸카페)</td><td data-l="비목" class="bk">인사포상업무추진</td></tr>
+    <tr data-s="시장 2027년 교육훈련 계획 수립 관련 업무협의 간담회비 집행 목사골 공무원교육실시"><td data-l="사용자"><span class="jw jw-mayor">시장</span></td><td data-l="사용일시" class="dt">2026-10-21<span class="tm">11:50</span></td><td data-l="집행목적" class="pu">2027년 교육훈련 계획 수립 관련 업무협의 간담회비 집행</td><td data-l="사용금액" class="amt">75,000</td><td data-l="대상" class="ctr">5명</td><td data-l="사용장소" class="pl">목사골</td><td data-l="비목" class="bk">공무원교육실시</td></tr>
+    <tr class="hl" data-s="시장 통합특별시 인사운영 등 의견수렴 언론인 관계자 간담 본향 인사포상업무추진"><td data-l="사용자"><span class="jw jw-mayor">시장</span></td><td data-l="사용일시" class="dt">2026-10-22<span class="tm">20:02</span></td><td data-l="집행목적" class="pu"><span class="badge red">언론인</span> 통합특별시 인사운영 등 의견수렴 언론인 관계자 간담</td><td data-l="사용금액" class="amt">470,000</td><td data-l="대상" class="ctr">12명</td><td data-l="사용장소" class="pl">본향</td><td data-l="비목" class="bk">인사포상업무추진</td></tr>
+    <tr data-s="인사정책관 인재교육원 단기교육 통합 운영 관련 간담회비 집행 연화 공무원교육실시"><td data-l="사용자"><span class="jw">인사정책관</span></td><td data-l="사용일시" class="dt">2026-10-26<span class="tm">20:28</span></td><td data-l="집행목적" class="pu">인재교육원 단기교육 통합 운영 관련 간담회비 집행</td><td data-l="사용금액" class="amt">134,000</td><td data-l="대상" class="ctr">5명</td><td data-l="사용장소" class="pl">연화</td><td data-l="비목" class="bk">공무원교육실시</td></tr>
+    <tr data-s="인사정책관 임기제 근무기간 연장 관련 간담회비 집행 39참편한콩나물 인사포상업무추진"><td data-l="사용자"><span class="jw">인사정책관</span></td><td data-l="사용일시" class="dt">2026-10-27<span class="tm">12:32</span></td><td data-l="집행목적" class="pu">임기제 근무기간 연장 관련 간담회비 집행</td><td data-l="사용금액" class="amt">63,300</td><td data-l="대상" class="ctr">7명</td><td data-l="사용장소" class="pl">39참편한콩나물</td><td data-l="비목" class="bk">인사포상업무추진</td></tr>
+    <tr data-s="인사정책관 글로벌리더과정 운영 관련 간담회비 집행 청민 공무원교육실시"><td data-l="사용자"><span class="jw">인사정책관</span></td><td data-l="사용일시" class="dt">2026-10-27<span class="tm">19:57</span></td><td data-l="집행목적" class="pu">글로벌리더과정 운영 관련 간담회비 집행</td><td data-l="사용금액" class="amt">144,000</td><td data-l="대상" class="ctr">6명</td><td data-l="사용장소" class="pl">청민</td><td data-l="비목" class="bk">공무원교육실시</td></tr>
+    <tr data-s="인사정책관 장기 국외 훈련 관련 간담회비 집행 브우디엔 디엠아이 주식회사 공무원교육실시"><td data-l="사용자"><span class="jw">인사정책관</span></td><td data-l="사용일시" class="dt">2026-10-29<span class="tm">12:17</span></td><td data-l="집행목적" class="pu">장기 국외 훈련 관련 간담회비 집행</td><td data-l="사용금액" class="amt">45,000</td><td data-l="대상" class="ctr">3명</td><td data-l="사용장소" class="pl">브우디엔(디엠아이 주식회사)</td><td data-l="비목" class="bk">공무원교육실시</td></tr>
+    <tr data-s="시장 계획인사교류 파견 관련 업무협의 간담회 제주 선채향 광주 인사포상업무추진"><td data-l="사용자"><span class="jw jw-mayor">시장</span></td><td data-l="사용일시" class="dt">2026-10-30<span class="tm">11:44</span></td><td data-l="집행목적" class="pu">계획인사교류 파견 관련 업무협의 간담회</td><td data-l="사용금액" class="amt">36,000</td><td data-l="대상" class="ctr">3명</td><td data-l="사용장소" class="pl">제주 선채향 광주</td><td data-l="비목" class="bk">인사포상업무추진</td></tr>
+  </tbody>
+</table>
+<p class="jnote">비목별로는 인사포상업무추진 8건 1,281,200원, 공무원교육실시 6건 543,600원, 시험관리 2건 78,600원입니다. 게시판에 적힌 결제방법은 16건 모두 신용카드입니다. 사용자를 보면 시장 5건, 인사정책관 9건, 행정부시장 2건입니다.</p>
+
+<div class="stdbox">
+  <h3>관련 기준 3종</h3>
+  <dl>
+    <dt>「지방자치단체 업무추진비 집행에 관한 규칙」 제2조 <span class="src">행정안전부령 제381호(2023. 3. 3. 일부개정)</span></dt>
+    <dd>업무추진비를 “지방자치단체의 장과 보조기관, 의회사무기구의 장, 소속 행정기관의 장 및 하부행정기관의 장의 직무수행에 드는 비용과 지방자치단체가 시행하는 <b>행사, 시책추진사업 및 투자사업의 원활한 추진을 위한 비용</b>”으로 정의합니다.</dd>
+    <dt>행정안전부 「지방자치단체 예산편성 운영기준」</dt>
+    <dd>시책추진업무추진비는 “경비의 목적에 따라 해당 부서의 정책사업에 포함하여 편성”하도록 하고 있습니다.</dd>
+    <dt>「지방자치단체 회계관리에 관한 훈령」 별표 3 <span class="src">세출예산 성질별 분류 집행기준 · 업무추진비(203목)</span></dt>
+    <dd>“업무추진비를 <b>단체장 위주로 집행하여서는 안 된다</b>”고 규정합니다. 같은 기준은 집행목적·일시·장소·집행대상을 증빙서류에 적어 사용 용도를 밝히도록 하고, 간담회 등 접대비는 특별한 사유가 없으면 1인 1회당 4만 원 이하로 집행하도록 하고 있습니다.</dd>
+  </dl>
+  <p class="jnote">기준 문구는 위 3종의 조문·편성기준·집행기준에 적힌 내용을 옮긴 것입니다. 이 사안의 위법 여부는 별도 판단이 필요하며, 이 화면은 공개된 집행내역과 기준 문구를 나란히 둔 것입니다.</p>
+</div>
 </section>
 
 <section id="gallery" aria-labelledby="gal-h">
@@ -430,7 +552,8 @@ const ROWS = [
   award:'인사정책관 포상금(303-01) 편성·집행은 미확인입니다.',
   reveal:'인사정책관은 7·8·9·10월분을 게시했고 금액도 지출정보와 맞습니다. 다만 시장 명의 업무추진비 107건 40,224,280원은 게시판에 올라와 있지 않습니다.',
   cau:'생일 격려품은 총무과 203-01이고, 전국 조사는 인사·포상 203-03입니다. 과목이 달라 ‘전국 0건’과 같은 줄에서 배수로 말할 수 없습니다.',
-  ev:[], evNote:'게시글 seq 104(2026-08-10)·186(09-17)·270(10-15)·322(11-10) 게시분과 인사정책관 지출정보 54행(2026년)이 근거입니다.'
+  ev:[], evNote:'게시글 seq 104(2026-08-10)·186(09-17)·270(10-15)·322(11-10) 게시분과 인사정책관 지출정보 54행(2026년)이 근거입니다.',
+  more:'인사정책관 2026년 10월 사용내역 16건 전수 표 보기'
 },
 {
   i:1, name:'서울특별시', dept:'행정국 인사과', region:'수도권',
@@ -674,6 +797,7 @@ function detailHTML(r){
     <div class="cau"><b>비교 주의</b> · ${esc(r.cau)}</div>
     ${evs}
     ${r.evNote ? `<p class="evnote">${esc(r.evNote)}</p>` : ''}
+    ${r.more ? `<p class="evnote"><a class="jump" href="#jeonnam16">${esc(r.more)}</a></p>` : ''}
     <p class="evnote">증거 화면은 조회 시점의 누리집 화면입니다. 지자체명은 화면에 나온 그대로 두었습니다.</p>`;
 }
 
@@ -724,7 +848,27 @@ $('f-q').addEventListener('input', render);
 $('f-reset').addEventListener('click', () => { $('f-region').value=''; $('f-grade').value=''; $('f-case').value=''; $('f-q').value=''; render(); });
 render();
 
-// 요약 카드 → 필터
+// 전남광주 10월 16건 표 검색
+(function(){
+  const q = document.getElementById('j-q');
+  const tb = document.querySelector('#jt tbody');
+  const cnt = document.getElementById('j-count');
+  if (!q || !tb || !cnt) return;
+  const rows = Array.prototype.slice.call(tb.querySelectorAll('tr'));
+  function run(){
+    const v = q.value.trim().toLowerCase();
+    let n = 0;
+    rows.forEach(function(tr){
+      const hay = ((tr.dataset.s || '') + ' ' + tr.textContent).toLowerCase();
+      const hit = !v || hay.indexOf(v) !== -1;
+      tr.style.display = hit ? '' : 'none';
+      if (hit) n++;
+    });
+    cnt.textContent = rows.length + '건 가운데 ' + n + '건 표시';
+  }
+  q.addEventListener('input', run);
+  run();
+})();
 document.querySelectorAll('.issue').forEach(b => b.addEventListener('click', () => {
   $('f-case').value = b.dataset.case; $('f-region').value=''; $('f-grade').value=''; $('f-q').value='';
   render();
