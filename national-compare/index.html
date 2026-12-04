@@ -1,0 +1,805 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>인사·포상 시책업무추진비 전국 16곳 대조 | 취재N</title>
+<meta name="description" content="전남광주통합특별시(민형배 시장)와 전국 15개 광역지자체의 인사·포상 시책업무추진비를 2026년 3분기 공개 자료로 대조한 표. 생일 격려품 현금 지급, 언론인 간담회, 48만~49만 원대 집행, 게시판 공개 실태를 지자체별 증거 화면과 함께 정리했습니다. 취재N.">
+<meta name="author" content="취재N (reportn.co.kr)">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f5f2; --paper:#ffffff; --ink:#1c1c1a; --muted:#6b6a65; --line:#e3e1db;
+  --navy:#1e2f4d; --navy-soft:#e8ecf3;
+  --accent:#b3261e; --accent-soft:#f6e3e1;
+  --ok:#1d5e2b; --ok-soft:#e3f1e5;
+  --chip:#efede8;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#161615; --paper:#1f1f1d; --ink:#eceae4; --muted:#a3a19a; --line:#34332f;
+    --navy:#9db4d8; --navy-soft:#232c3a;
+    --accent:#ef6b61; --accent-soft:#3a2321; --ok:#8fd19e; --ok-soft:#1f3324; --chip:#2b2a27; }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans KR",system-ui,-apple-system,"Malgun Gothic",sans-serif;font-size:15.5px;line-height:1.65}
+.wrap{max-width:1120px;margin:0 auto;padding:28px 16px 64px}
+header .kicker{color:var(--accent);font-weight:700;font-size:13px;letter-spacing:.04em}
+h1{font-size:clamp(23px,4vw,33px);line-height:1.32;margin:6px 0 10px;letter-spacing:-.01em}
+.lede{color:var(--muted);margin:0 0 6px;max-width:840px}
+.lede strong{color:var(--ink)}
+.lede2{color:var(--muted);font-size:13.5px;margin:0 0 4px;max-width:860px}
+
+/* 요약 카드 */
+.issues{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:22px 0 4px}
+.issue{position:relative;display:block;text-align:left;width:100%;background:var(--paper);color:var(--ink);font:inherit;
+  border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:10px;padding:15px 17px 44px;cursor:pointer;
+  transition:transform .14s ease, box-shadow .14s ease, border-color .14s ease}
+.issue:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.10);border-color:var(--accent)}
+.issue:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.issue .no{font-size:11.5px;font-weight:700;color:var(--accent);letter-spacing:.06em}
+.issue h2{font-size:16.5px;line-height:1.4;margin:3px 0 9px;font-weight:700}
+.steps{display:flex;align-items:flex-end;gap:10px;flex-wrap:wrap}
+.steps .st{display:flex;flex-direction:column;line-height:1.1}
+.steps .st b{font-size:clamp(19px,2.5vw,25px);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.steps .st i{font-style:normal;font-size:11.5px;color:var(--muted);margin-top:5px}
+.steps .vs{color:var(--muted);font-weight:700;font-size:13px;padding-bottom:16px}
+.issue .sub{font-size:12.8px;color:var(--muted);margin-top:9px;line-height:1.6}
+.issue .go{position:absolute;left:17px;bottom:12px;font-size:12.5px;font-weight:700;color:var(--accent)}
+.issue .go::after{content:" →"}
+
+.notice{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--navy);padding:11px 14px;border-radius:6px;margin:16px 0 18px}
+.notice summary{cursor:pointer;font-weight:700;font-size:14.5px}
+.notice ul{margin:10px 0 0;padding-left:18px;color:var(--muted);font-size:13.8px}
+.notice li{margin:6px 0}
+.notice li b{color:var(--ink)}
+
+h2.sect{font-size:19px;margin:30px 0 4px;letter-spacing:-.01em}
+p.secthint{color:var(--muted);font-size:13.5px;margin:0 0 12px}
+
+/* 필터 */
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:10px;margin:10px 0 10px}
+select,input[type=search]{font:inherit;font-size:14.5px;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+input[type=search]{flex:1;min-width:170px}
+button{font:inherit;font-size:13.5px;padding:8px 13px;border-radius:6px;border:1px solid var(--ink);background:var(--ink);color:var(--paper);cursor:pointer}
+button.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+button.ghost:hover{border-color:var(--accent);color:var(--accent)}
+.count{font-size:13.5px;color:var(--muted);margin:8px 2px 10px}
+.count b{color:var(--ink)}
+.legend-grade{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12.8px;color:var(--muted);margin:0 0 12px}
+.legend-grade b{color:var(--ink)}
+
+/* 표 */
+table{width:100%;border-collapse:collapse;background:var(--paper);border:1px solid var(--line);border-radius:8px;font-size:14.5px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:12px;color:var(--muted);font-weight:500;background:var(--chip);white-space:nowrap}
+tbody tr.row{cursor:pointer}
+tbody tr.row:hover{background:var(--bg)}
+tbody tr.row:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.c-name{min-width:150px}
+.c-name .nm{font-weight:700}
+.c-name .dp{display:block;font-size:12px;color:var(--muted);margin-top:1px}
+.c-grade{white-space:nowrap}
+.g{display:inline-block;min-width:22px;text-align:center;font-weight:800;font-size:12.5px;padding:1px 6px;border-radius:5px;background:var(--chip)}
+.g.A{background:var(--ok-soft);color:var(--ok)}
+.g.B{background:var(--navy-soft);color:var(--navy)}
+.g.C{background:var(--accent-soft);color:var(--accent)}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.c-b{white-space:nowrap}
+.tiny{font-size:12px;color:var(--muted)}
+.flags{display:flex;flex-wrap:wrap;gap:4px;max-width:230px}
+.badge{display:inline-flex;align-items:center;padding:1px 7px;border-radius:999px;font-size:11.5px;background:var(--chip);color:var(--ink);white-space:nowrap}
+.badge.red{background:var(--accent-soft);color:var(--accent)}
+.badge.green{background:var(--ok-soft);color:var(--ok)}
+.badge.blue{background:var(--navy-soft);color:var(--navy)}
+.chev{display:inline-block;color:var(--muted);font-size:12px;margin-left:5px;transition:transform .15s ease}
+tr.row[aria-expanded="true"] .chev{transform:rotate(180deg)}
+tr.gd td{background:var(--bg);padding:14px 16px 18px;font-size:14px}
+.gd .verdict{font-weight:700;margin:0 0 10px;line-height:1.55}
+.gd dl{display:grid;grid-template-columns:112px 1fr;gap:7px 14px;margin:0 0 12px}
+.gd dt{color:var(--navy);font-weight:700;font-size:13px}
+.gd dd{margin:0;color:var(--ink)}
+.gd .cau{border-left:3px solid var(--accent);padding:8px 12px;background:var(--paper);border-radius:4px;color:var(--muted);font-size:13.4px;margin:0 0 12px}
+.gd .cau b{color:var(--accent)}
+.evlist{display:flex;flex-wrap:wrap;gap:8px;margin-top:2px}
+.evbtn{display:block;width:150px;padding:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--paper);cursor:zoom-in}
+.evbtn img{display:block;width:100%;height:88px;object-fit:cover;object-position:top left}
+.evbtn span{display:block;font-size:11px;color:var(--muted);padding:4px 6px;line-height:1.35;text-align:left}
+.gd .evnote{font-size:12.5px;color:var(--muted);margin:8px 0 0}
+
+/* 증거 갤러리 */
+.gal-org{margin:18px 0 6px;font-size:15px;font-weight:700;display:flex;align-items:baseline;gap:8px}
+.gal-org .r{font-size:12px;font-weight:400;color:var(--muted)}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.gal figure{margin:0;background:var(--paper);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.gal button{display:block;width:100%;padding:0;border:none;background:none;cursor:zoom-in;border-radius:0}
+.gal img{display:block;width:100%;height:170px;object-fit:cover;object-position:top left;-webkit-user-drag:none}
+.gal figcaption{padding:8px 10px 10px;font-size:12.8px;color:var(--muted);line-height:1.5}
+.gal figcaption b{display:block;color:var(--ink);font-size:13.2px;margin-bottom:2px}
+
+/* 라이트박스 */
+.lb{position:fixed;inset:0;z-index:80;background:rgba(12,12,11,.93);display:none;flex-direction:column}
+.lb.on{display:flex}
+.lb .bar{display:flex;align-items:center;gap:10px;padding:9px 12px;color:#f2f0ea;font-size:13px}
+.lb .bar .ttl{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lb .bar button{background:transparent;color:#f2f0ea;border-color:rgba(255,255,255,.4);padding:6px 12px}
+.lb .stage{flex:1;display:flex;align-items:center;justify-content:center;padding:0 10px 10px;min-height:0}
+.lb .stage img{max-width:100%;max-height:100%;object-fit:contain;-webkit-user-drag:none;background:#fff}
+.lb .cap{color:#cfcdc6;font-size:12.5px;padding:0 14px 14px;line-height:1.55;max-height:20vh;overflow:auto}
+
+footer{margin-top:34px;font-size:13.5px;color:var(--muted)}
+footer a{color:inherit}
+footer h3{font-size:13.5px;color:var(--ink);margin:16px 0 4px}
+footer ol{padding-left:20px;margin:6px 0;font-size:12.8px;line-height:1.7}
+
+/* 취재N 저작권 표시 · 무단 전재 금지 */
+body{-webkit-user-select:none;-moz-user-select:none;user-select:none;-webkit-touch-callout:none}
+input[type=search],input[type=text],input[type=checkbox],textarea,select,[contenteditable="true"]{-webkit-user-select:text;user-select:text}
+.wm{position:fixed;inset:0;z-index:0;pointer-events:none;-webkit-user-select:none;user-select:none;
+  background-repeat:repeat;background-size:360px 240px;
+  background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='240'%3E%3Ctext x='180' y='124' text-anchor='middle' font-family='Noto Sans KR,sans-serif' font-size='24' font-weight='700' fill='%23767670' fill-opacity='0.085' transform='rotate(-24 180 124)'%3E%EC%B7%A8%EC%9E%ACN%20%C2%B7%20reportn.co.kr%3C/text%3E%3C/svg%3E")}
+.wrap{position:relative;z-index:1}
+.crbar{display:flex;flex-wrap:wrap;align-items:center;gap:3px 12px;background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:6px;padding:8px 12px;margin:0 0 18px;font-size:12.5px;line-height:1.55;color:var(--muted)}
+.crbar .who{font-weight:800;color:var(--ink);letter-spacing:.03em;white-space:nowrap}
+.crnotice{font-size:12.5px;line-height:1.65;color:var(--muted);margin:6px 0 16px}
+.crnotice b{color:var(--accent)}
+.crfoot{margin:0 0 12px;padding:12px 14px;background:var(--paper);border:1px solid var(--line);border-radius:8px;
+  font-size:12.5px;line-height:1.7;color:var(--muted)}
+.crfoot .mk{display:block;font-weight:800;color:var(--ink);letter-spacing:.03em;margin-bottom:2px}
+@media print{.wm{display:none}}
+
+@media (max-width:820px){
+  .issues{grid-template-columns:1fr}
+  .gal{grid-template-columns:repeat(2,1fr)}
+  .gal img{height:150px}
+}
+@media (max-width:760px){
+  .wrap{padding:20px 12px 48px}
+  h1{font-size:21px}
+  .issue{padding:13px 15px 40px}
+  .issue h2{font-size:15.5px}
+  .steps .st b{font-size:20px}
+  .controls{gap:8px;padding:10px}
+  .controls select{flex:1 1 calc(50% - 4px);min-width:0}
+  .controls input[type=search]{flex:1 1 100%}
+  .controls button{flex:1 1 100%}
+  .mhint{display:block;font-size:12px;color:var(--muted);margin:0 2px 8px}
+  /* 표 → 카드형 리스트 */
+  table{background:transparent;border:none;border-radius:0;display:block;font-size:15px}
+  thead{display:none}
+  tbody{display:block}
+  tr.row{display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 10px;background:var(--paper);
+     border:1px solid var(--line);border-radius:10px;padding:11px 13px;margin:0 0 8px}
+  tr.row td{display:block;border:none;padding:0;text-align:left;white-space:normal}
+  .c-name{order:1;flex:1 1 auto;min-width:0}
+  .c-name .nm{font-size:16px}
+  .c-grade{order:2}
+  .c-budget{order:3;margin-left:auto;text-align:right;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .c-budget.isnum::after{content:"천원";font-size:11px;font-weight:400;color:var(--muted);margin-left:2px}
+  .c-b,.c-p,.c-tri{order:4;flex:0 0 100%;font-size:12.8px;color:var(--muted)}
+  .c-b::before{content:"게시판 ";font-size:11px;opacity:.8}
+  .c-p::before{content:"지출정보 ";font-size:11px;opacity:.8}
+  .c-tri::before{content:"대조 ";font-size:11px;opacity:.8}
+  .c-board{order:5;flex:0 0 100%;font-size:12.8px;color:var(--muted);margin-top:2px}
+  .c-board::before{content:"공개 ";font-size:11px;opacity:.8}
+  .c-flag{order:6;flex:0 0 100%;margin-top:7px}
+  .flags{max-width:none}
+  tr.gd{display:block;background:var(--bg);border:1px dashed var(--line);border-radius:10px;padding:0;margin:-4px 0 10px}
+  tr.gd td{display:block;padding:12px 13px}
+  .gd dl{grid-template-columns:1fr;gap:2px}
+  .gd dt{margin-top:9px;font-size:12px}
+  .gd dt:first-child{margin-top:0}
+  .evbtn{width:calc(50% - 4px)}
+  .gal{grid-template-columns:1fr 1fr;gap:8px}
+  .gal img{height:120px}
+  .gal figcaption{font-size:12px;padding:6px 8px 8px}
+}
+@media (prefers-reduced-motion: reduce){ *{transition:none !important} }
+</style>
+</head>
+<body>
+<div class="wm" aria-hidden="true"></div>
+<div class="wrap">
+<div class="crbar" role="note">
+  <span class="who">© 취재N · reportn.co.kr</span>
+  <span>© 취재N (reportn.co.kr) · 본 취재 자료와 가공 데이터의 무단 전재·재배포·상업적 이용을 금합니다.</span>
+</div>
+
+<header>
+  <div class="kicker">취재N 데이터 공개 · 전국 15+1 대조</div>
+  <h1>인사·포상 시책업무추진비, 전국 16곳과 민형배 시장</h1>
+  <p class="lede">전남광주통합특별시(민형배 시장)의 <strong>인사·포상 시책비</strong>와 <strong>생일 격려품</strong>은 다른 광역과 어떻게 다를까요. 2026년 3분기(7~9월) 공개 자료를 같은 기준으로 맞춰 전국 16곳을 나란히 놓았습니다. 표의 지자체를 누르면 판정과 증거 화면이 열립니다.</p>
+  <p class="lede2">기준 시점 2026년 12월 4일 조회. 예산서는 2026년 본예산(부산은 3회 추경 병행), 집행은 게시판 사용일·지출정보 지급일을 나눠 2026년 7~9월 구간으로 봤습니다. 확인하지 못한 칸은 추정하지 않고 ‘확인 불가’로 남겼습니다.</p>
+
+  <section class="issues" aria-label="핵심 요약 4가지">
+    <button type="button" class="issue" data-case="triad">
+      <div class="no">요약 ①·대조 현황</div>
+      <h2>예산서·게시판·지출정보가 모두 맞는 곳, 16곳 중 4곳</h2>
+      <div class="steps">
+        <span class="st"><b>4</b><i>3자 대조 성립 / 16곳</i></span>
+        <span class="vs">·</span>
+        <span class="st"><b>9</b><i>3분기 집행 확인</i></span>
+        <span class="vs">·</span>
+        <span class="st"><b>6</b><i>확인 불가</i></span>
+      </div>
+      <div class="sub">성립은 전남광주·서울·인천·세종. 세종은 인사 전담 과가 없어 전 부서 1,453건 전수로 대신했습니다. 확인 불가는 경기·강원·충남·울산·전북·제주.</div>
+      <span class="go">이 4곳만 보기</span>
+    </button>
+    <button type="button" class="issue" data-case="birth">
+      <div class="no">요약 ②·생일 격려품</div>
+      <h2>매달 현금으로 나간 생일 격려품</h2>
+      <div class="steps">
+        <span class="st"><b>1,569만 원</b><i>전남광주 총무과 4건(11월분 포함)</i></span>
+        <span class="vs">vs</span>
+        <span class="st"><b>0건</b><i>확인된 8곳 인사·포상 시책비</i></span>
+      </div>
+      <div class="sub">전남광주는 총무과 기관운영업무추진비(203-01)에서 1인 3만 원을 현금으로 지급했습니다. 부산은 생일 축하를 포상금(303-01) 물품 예산 1억6,000만 원으로 편성해 과목과 수단이 다릅니다.</div>
+      <span class="go">이 항목 보기</span>
+    </button>
+    <button type="button" class="issue" data-case="press">
+      <div class="no">요약 ③·언론인 간담회</div>
+      <h2>인사 시책비로 연 언론인 간담, 전국에서 두 곳</h2>
+      <div class="steps">
+        <span class="st"><b>47만 원</b><i>전남광주 인사정책관 1건 12명</i></span>
+        <span class="vs">vs</span>
+        <span class="st"><b>9만 원</b><i>대전 인사과 2건</i></span>
+      </div>
+      <div class="sub">전남광주 470,000원은 3분기가 아니라 10월 사용분(지급 11-11)입니다. 3분기 인사부서 집행이 확인된 7곳 36건에서는 언론인 간담이 0건입니다.</div>
+      <span class="go">이 항목 보기</span>
+    </button>
+    <button type="button" class="issue" data-case="u50">
+      <div class="no">요약 ④·48만 원대와 공개 실태</div>
+      <h2>50만 원을 살짝 밑도는 집행, 같은 목적으로 두 번은 부산뿐</h2>
+      <div class="steps">
+        <span class="st"><b>37건</b><i>전남광주 전 부서 공개분 3,601건 중</i></span>
+        <span class="vs">·</span>
+        <span class="st"><b>0건</b><i>같은 기준(인사정책관 3분기)</i></span>
+      </div>
+      <div class="sub">15곳에서 확인된 48만~49만9,999원은 7건. 같은 목적 반복은 부산 인사과(7/29·8/12 각 480,000원)가 유일합니다. 부산은 3분기 파일이 문서보안으로 잠겨 있고, 경북은 8·9월분이 없습니다.</div>
+      <span class="go">이 항목 보기</span>
+    </button>
+  </section>
+
+  <p class="crnotice"><b>© 취재N (reportn.co.kr)</b> · 본 취재 자료와 가공 데이터의 무단 전재·재배포·상업적 이용을 금합니다. 인용 시 출처 ‘취재N(reportn.co.kr)’을 밝혀 주십시오.</p>
+
+  <details class="notice">
+    <summary>읽기 전에 확인해 주세요 — 표를 읽는 세 가지 기준과 한계</summary>
+    <ul>
+      <li><b>① 사용일과 지급일은 다른 칸입니다.</b> 업무추진비 게시판은 사용일시, 지출정보는 지급일자 기준입니다. 지자체마다 전월 사용분을 다음 달에 몰아 지급해 두 값이 어긋납니다. 같은 칸에서 더하거나 빼지 않았습니다.</li>
+      <li><b>② 과목이 다릅니다.</b> 생일 격려품·경조사비는 대부분 총무과의 기관운영업무추진비(203-01)에서 나가고, 전국 15곳 조사는 인사·포상 부서의 시책추진업무추진비(203-03)를 봤습니다. ‘0건’은 그 범위 안에서만 뜻이 있습니다.</li>
+      <li><b>③ 분모는 16곳입니다.</b> 전남광주를 넣으면 16곳, 빼면 15곳입니다. 15곳만 셀 때는 그렇게 적었습니다. 문장마다 분모가 다르므로 숫자를 서로 더해 16으로 맞추지 마십시오.</li>
+      <li><b>합계는 내지 않았습니다.</b> 대전은 8·9월만, 경북은 7월만 확인돼 기간이 다르고, 기준(사용일·지급일)도 달라 합산하면 반론이 옵니다.</li>
+      <li><b>‘확인 불가’와 ‘없음’은 다릅니다.</b> 게시판이 멈췄거나 부서 단위로 떼어낼 수 없어 확인하지 못한 곳은 ‘확인 불가·판단 불가’로 적었습니다. 지출이 없었다는 뜻이 아닙니다.</li>
+      <li><b>포상은 다른 문(門)입니다.</b> 서울 787,000천원·인천 174,000천원·부산 1,724,500천원·충남 25,000천원·세종 3,000천원 등은 포상금(303-01)으로 따로 편성돼 있습니다.</li>
+    </ul>
+  </details>
+</header>
+
+<section id="compare" aria-labelledby="compare-h">
+<h2 class="sect" id="compare-h">전국 16곳 비교표</h2>
+<p class="secthint">지자체명을 검색하거나 권역·대조등급·특이사례로 걸러 보십시오. 줄을 누르면 그 지자체의 판정과 쟁점, 증거 화면이 펼쳐집니다.</p>
+
+<div class="legend-grade">
+  <span><b>A</b> 같은 과목·기간·부서 범위로 대조 가능</span>
+  <span><b>B</b> 부분 성립 — 기간·범위·열람 중 한 칸 어긋남</span>
+  <span><b>C</b> 성립하지 않음 — 공개자료 부재 또는 부서 단위 부재</span>
+</div>
+
+<div class="controls">
+  <select id="f-region" aria-label="권역">
+    <option value="">전체 권역</option>
+    <option>수도권</option><option>강원</option><option>충청</option><option>호남</option><option>영남</option><option>제주</option>
+  </select>
+  <select id="f-grade" aria-label="대조등급">
+    <option value="">전체 등급</option>
+    <option value="A">A · 3자 대조 가능</option>
+    <option value="B">B · 부분 성립</option>
+    <option value="C">C · 성립하지 않음</option>
+  </select>
+  <select id="f-case" aria-label="특이사례">
+    <option value="">전체 특이사례</option>
+    <option value="triad">3자 대조 성립</option>
+    <option value="birth">생일 현금 지급</option>
+    <option value="press">언론인 간담회</option>
+    <option value="u50">48만~49만 원대 집행</option>
+    <option value="rep48">48만 원대 반복</option>
+    <option value="drm">문서보안 잠금</option>
+    <option value="gap">게시판 중단·누락</option>
+    <option value="split">인사 단위 분리 불가</option>
+  </select>
+  <input type="search" id="f-q" placeholder="지자체·부서 검색 (예: 부산, 인사혁신과)" aria-label="지자체·부서 검색">
+  <button id="f-reset" class="ghost" type="button">필터 초기화</button>
+</div>
+<p class="mhint">휴대폰에서는 각 지자체가 카드로 표시됩니다. 카드를 누르면 상세가 열립니다.</p>
+<div class="count" id="count" aria-live="polite"></div>
+
+<table id="tbl">
+  <thead><tr>
+    <th>지자체 · 담당 부서</th><th>등급</th><th class="num">2026 편성(천원)</th>
+    <th>3분기 공개</th><th>3분기 게시판 집행(사용일)</th><th>3분기 지출정보(지급일)</th><th>쟁점</th>
+  </tr></thead>
+  <tbody id="tb"></tbody>
+</table>
+</section>
+
+<section id="gallery" aria-labelledby="gal-h">
+<h2 class="sect" id="gal-h">증거 화면</h2>
+<p class="secthint">지자체 누리집 게시판·예산서·재정정보 공개 화면을 2026년 12월 3~4일에 조회해 찍은 화면입니다. 누르면 크게 볼 수 있습니다.</p>
+<p class="crnotice"><b>© 취재N (reportn.co.kr)</b> · 아래 증거 화면의 무단 전재·재배포를 금합니다.</p>
+<div id="galbox"></div>
+</section>
+
+<footer>
+  <div class="crfoot">
+    <span class="mk">© 취재N (reportn.co.kr)</span>
+    본 취재 자료와 가공 데이터의 무단 전재·재배포·상업적 이용을 금합니다. 인용·인용 보도 시 출처 ‘취재N(reportn.co.kr)’을 밝혀 주십시오.
+  </div>
+  <h3>자료 출처</h3>
+  <ol>
+    <li>전남광주통합특별시 누리집 업무추진비 게시판 2026년 7~11월 게시분(2026. 12. 4. 조회) 및 첨부파일</li>
+    <li>전남광주통합특별시 세출예산 운용현황 공개시스템 지출정보(2026. 7. 1.~12. 1.)</li>
+    <li>전남광주통합특별시 2026년 본예산 세출예산사업명세서(203목 편성·산출근거)</li>
+    <li>서울특별시 2026년 예산서(행정국)·정보소통광장 업무추진비 게시판·세부사업별 세출현황</li>
+    <li>인천광역시 2026년 세출예산사업명세서(행정안전위원회)·업무추진비 게시판·세부사업별 세출현황</li>
+    <li>경기도청 업무추진비 공개 게시판·세부사업별 세출현황 / 강원특별자치도 세입세출 계약정보공개시스템·업무추진비 공개 조례안(2026-10-23 발의)</li>
+    <li>대전광역시 2026년 제2회 추경 세출예산사업명세서·업무추진비 게시판·재정정보 공개</li>
+    <li>세종특별자치시 2026년 본예산 세출예산사업명세서·업무추진비 게시판(부서별)·세출현황</li>
+    <li>충청북도 2026년 본예산 세출예산사업명세서(행정국)·업무추진비 게시판·재정정보 공개 / 충청남도 2026년 본예산 세출예산사업명세서·업무추진비 게시판</li>
+    <li>부산광역시 2026년 본예산 세출예산사업명세서(행정자치국, 64쪽) 및 2026년 제3회 추경(6쪽), 정보공개 업무추진비 게시판(2026년 3분기 인사과)·지출건별 내역</li>
+    <li>대구광역시 2026년 본예산 세출예산사업명세서(행정국, 32쪽), 정보공개 업무추진비(인사혁신과 2026년 3분기)·세부사업별 세출현황</li>
+    <li>울산광역시 2026년 본예산 세출예산사업명세서(총무과, 2쪽)·부서장 업무추진비 게시판</li>
+    <li>경상북도 업무추진비 게시판(인사과·인재복지과 2026년 7월분) / 경상남도 업무추진비 게시판(인사과 2026년 3분기)</li>
+    <li>전북특별자치도 업무추진비 게시판(일일 공개)·제주특별자치도 도 본청 업무추진비 게시판(총무과 월별)</li>
+    <li>「지방자치단체 업무추진비 집행에 관한 규칙」(행정안전부령 제381호) 제4조②·별표 1 / 「지방자치단체 회계관리에 관한 훈령」 제13조</li>
+    <li>취재N 서면 질의서 2026-00531-1·2·3-1~3-5호, 2026-00539호</li>
+  </ol>
+  <p>집행액은 게시판은 사용일, 지출정보는 지급일 기준으로 나눠 적었고 서로 합산하지 않았습니다. 오류 제보: 취재N(reportn.co.kr)</p>
+</footer>
+</div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="증거 화면 크게 보기">
+  <div class="bar">
+    <span class="ttl" id="lb-ttl"></span>
+    <button type="button" id="lb-prev" class="ghost">이전</button>
+    <button type="button" id="lb-next" class="ghost">다음</button>
+    <button type="button" id="lb-close" class="ghost">닫기</button>
+  </div>
+  <div class="stage"><img id="lb-img" alt="" draggable="false"></div>
+  <div class="cap" id="lb-cap"></div>
+</div>
+
+<script>
+const EV = {
+  '01-seoul-01': {src:'screenshots/01-seoul-01-board-2026-07.png', t:'서울시 인사과 업무추진비 게시판(2026년 7월 검색)'},
+  '01-seoul-02': {src:'screenshots/01-seoul-02-spend.png', t:'서울 ‘공정하고 합리적인 인사관리 운영’ 세부사업 지출현황'},
+  '01-seoul-03': {src:'screenshots/01-seoul-03-board-2026-09.png', t:'서울시 게시판 2026년 9월분 — 498,000원 건'},
+  '02-incheon-01': {src:'screenshots/02-incheon-01-board-2026-09.png', t:'인천시 인사과 업무추진비 게시판(2026년 9월)'},
+  '03-daejeon-01': {src:'screenshots/03-daejeon-01-insi-2026.png', t:'대전시 ‘인사’ 세부사업 조회 화면(2026-09-30 기준)'},
+  '03-daejeon-02': {src:'screenshots/03-daejeon-02-info-project.png', t:'대전시 재정정보 공개 — 사업 및 예산(인사업무추진)'},
+  '03-daejeon-03': {src:'screenshots/03-daejeon-03-board-8-11.png', t:'대전시 업무추진비 게시판 인사과(2026년 8~11월)'},
+  '03-daejeon-04': {src:'screenshots/03-daejeon-04-budget-5249.png', t:'대전시 2026년 세출예산사업명세서 인사과 시책추진업무추진비 5,249천원'},
+  '04-sejong-01': {src:'screenshots/04-sejong-01-spend.png', t:'세종시 세출현황 — 인사관리 지출내역'},
+  '04-sejong-02': {src:'screenshots/04-sejong-02-board-7-10.png', t:'세종시 업무추진비 게시판 2026년 7~10월 부서별 공개'},
+  '04-sejong-03': {src:'screenshots/04-sejong-03-budget-59370.png', t:'세종시 2026년 본예산 운영지원과 시책추진업무추진비 59,370천원'},
+  '04-sejong-04': {src:'screenshots/04-sejong-04-budget-award.png', t:'세종시 2026년 본예산 — 인사관리 시책 업무추진비 없음, 포상금 3,000천원'},
+  '05-chungbuk-01': {src:'screenshots/05-chungbuk-01-board-last2026-01.png', t:'충북도 인사혁신과 게시판 — 최신 2026년 1월분'},
+  '05-chungbuk-02': {src:'screenshots/05-chungbuk-02-spend-10.png', t:'충북도 인사혁신과 2026년 3분기 시책비 지출정보 10건'},
+  '05-chungbuk-03': {src:'screenshots/05-chungbuk-03-budget-3000.png', t:'충북도 2026년 본예산 인사혁신과 시책추진업무추진비 3,000천원'},
+  '06-chungnam-01': {src:'screenshots/06-chungnam-01-board-last2022.png', t:'충남도 업무추진비 공개 화면 — 게시글 목록이 아닌 안내 화면'},
+  '06-chungnam-02': {src:'screenshots/06-chungnam-02-no-dept.png', t:'충남도 재정정보 공개 — 분야별 집행현황만 있고 부서 지출내역 없음'},
+  '07-gyeonggi-01': {src:'screenshots/07-gyeonggi-01-board-last2017.png', t:'경기도 인사과 게시판 검색 — 2017년 이후 없음'},
+  '08-gangwon-01': {src:'screenshots/08-gangwon-01-budget-system.png', t:'강원도 세입세출 계약정보공개시스템 — 인사관리 항목'},
+  '09-busan-01': {src:'screenshots/09-busan-01-board-q3.png', t:'부산시 ‘2026년 3분기 업무추진비 집행내역(인사과)’ 게시글'},
+  '09-busan-02': {src:'screenshots/09-busan-02-spend-q3.png', t:'부산시 지출건별 내역 — 인사과 시책추진업무추진비 2건'},
+  '10-daegu-01': {src:'screenshots/10-daegu-01-board-q3.png', t:'대구시 인사혁신과 3분기 업무추진비 게시글(2026-10-20)'},
+  '11-ulsan-01': {src:'screenshots/11-ulsan-01-chief-board.png', t:'울산시 부서장 업무추진비 게시판 — 전체 2,268건'},
+  '12-gyeongbuk-01': {src:'screenshots/12-gyeongbuk-01-old-board.png', t:'경북도 게시판 ‘인사’ 검색 — 구 인사과 최신 2024년 4월분(작성 24-05-09)'},
+  '12-gyeongbuk-02': {src:'screenshots/12-gyeongbuk-02-july-post.png', t:'경북도 인재복지과 2026년 7월분 게시글(2026-08-10)'},
+  '13-gyeongnam-01': {src:'screenshots/13-gyeongnam-01-q3-post.png', t:'경남도 ‘2026년 3분기 인사과 업무추진비 집행내역’(2026-10-25)'},
+  '14-jeonbuk-01': {src:'screenshots/14-jeonbuk-01-board-zero.png', t:'전북도 게시판 작성자 ‘인사과’ 검색 — 0건'},
+  '15-jeju-01': {src:'screenshots/15-jeju-01-sep-post.png', t:'제주도 2026년 9월 총무과 게시글 — ‘정정’ 파일 첨부'}
+};
+const evSrc = k => EV[k] ? EV[k].src : '';
+const evThumb = k => EV[k] ? EV[k].src.replace('screenshots/','screenshots/thumbs/').replace(/\.png$/,'.jpg') : '';
+const evTitle = k => EV[k] ? EV[k].t : '';
+
+const ROWS = [
+{
+  i:0, name:'전남광주통합특별시', sub:'민형배 시장', dept:'인사정책관', region:'호남',
+  grade:'A', gradeShort:'A',
+  budget:'5,280', budgetNote:'「인사,포상업무추진」 / 인사정책관 시책비 3개 사업 계 12,480',
+  board:'있음 · 7·8·9·10월분', boardNote:'게시글 seq 104·186·270·322',
+  q3b:'40건 4,005,000원', q3p:'28건 2,801,300원', triad:'3자 일치',
+  tags:['triad','birth','press','u50'],
+  verdict:'A · 예산서(203목 편성)·게시판(7~10월분)·건별 지출정보의 금액이 서로 맞물립니다. 3분기 지출정보 금액 24종이 전부 게시판 사용분과 대응합니다.',
+  birth:'있음 — 총무과 기관운영업무추진비(203-01)로 7·8·9월 3건 11,490,000원. 1인 30,000원, 결제수단 ‘현금’, 사용처 ‘광주은행’입니다. 11월분 4,200,000원을 더하면 4건 15,690,000원이고 확인 인원은 383명입니다. 10월분은 지출정보에서 확인되지 않았습니다.',
+  press:'있음 — 인사정책관 「인사,포상업무추진」 시책비 470,000원(12명, 본향). 사용일 2026-10-22, 지급 11-11로 3분기가 아니라 4분기 사용분입니다.',
+  u50:'전 부서 공개분 3,601건 가운데 48만~49만9,999원 37건(480,000원 11건·490,000원 9건 등), 16개 부서에 흩어져 있습니다. 50만~50만9,999원은 0건입니다. 같은 기준(인사정책관 3분기)으로 맞추면 0건(최대 251,000원)입니다.',
+  award:'인사정책관 포상금(303-01) 편성·집행은 미확인입니다.',
+  reveal:'인사정책관은 7·8·9·10월분을 게시했고 금액도 지출정보와 맞습니다. 다만 시장 명의 업무추진비 107건 40,224,280원은 게시판에 올라와 있지 않습니다.',
+  cau:'생일 격려품은 총무과 203-01이고, 전국 조사는 인사·포상 203-03입니다. 과목이 달라 ‘전국 0건’과 같은 줄에서 배수로 말할 수 없습니다.',
+  ev:[], evNote:'게시글 seq 104(2026-08-10)·186(09-17)·270(10-15)·322(11-10) 게시분과 인사정책관 지출정보 54행(2026년)이 근거입니다.'
+},
+{
+  i:1, name:'서울특별시', dept:'행정국 인사과', region:'수도권',
+  grade:'A', budget:'37,800', budgetNote:'인사관리 운영 34,200 + 정년·명예퇴직자 격려 3,600',
+  board:'있음 · 7·8·9월분', boardNote:'8월분 공개일 미기재',
+  q3b:'49건 9,427,470원 (시책 44건 7,774,070원)', q3p:'40건 6,457,070원', triad:'건 단위 일치',
+  tags:['triad','u50'],
+  verdict:'A · 게시판과 지출정보가 건 단위로 맞습니다. 전월 사용분을 다음 달에 지급한 시차가 설명됩니다.',
+  birth:'없음 — 인사과 시책 40건에 생일 관련 지출이 0건입니다. 2024년 정원가산업무추진비로 ‘상반기 생일자 상품권’을 카드로 산 사례는 과거 자료에 있으나 현금 일괄 지급이 아닙니다.',
+  press:'없음 — 인사과 시책 40건 전부 인사제도·채용·평가·복무·교육 관련입니다.',
+  u50:'498,000원 1건(9-04, 16명)과 47만 원대 2건(475,000원·472,000원). 일자와 목적이 달라 분할 결제가 아닙니다.',
+  award:'포상금(303-01) 787,000천원 — 유공공무원 표창 부상금 등. 정년·명예퇴직자 격려 시책 3,600천원은 따로 있습니다.',
+  reveal:'7·8·9월분 공개. 인사과 시책비 편성은 37,800천원입니다.',
+  cau:'‘서울 1건’과 전남광주 37건은 모집단이 다릅니다. 서울은 인사과 시책비 기준, 전남광주는 전 부서 공개분 기준입니다.',
+  ev:['01-seoul-01','01-seoul-02','01-seoul-03']
+},
+{
+  i:2, name:'인천광역시', dept:'인사과', region:'수도권',
+  grade:'A', budget:'5,600', budgetNote:'인사관리 운영 3,600 + 국내교육훈련 2,000',
+  board:'있음 · 7·8·9월분', boardNote:'공개 8-03·9-04·10-06',
+  q3b:'16건 1,773,260원', q3p:'18건 1,943,200원', triad:'6월분 지급 시차',
+  tags:['triad'],
+  verdict:'A · 6월 사용분을 7-21에 일괄 지급해 게시판과 지출정보가 169,940원 차이 나는 것이 설명됩니다.',
+  birth:'없음 — 3분기 16건에 생일 항목이 0건입니다.',
+  press:'없음 — 9월 「공무원 포상 관련 업무협의 및 간담회」 50,000원(5명)은 언론이 아닙니다.',
+  u50:'48만 원대 없음(최대 279,000원). 동일 목적 분할 결제도 없습니다.',
+  award:'포상금(303-01) 174,000천원.',
+  reveal:'7·8·9월분 공개.',
+  cau:'인천의 ‘간담회 50,000원’을 언론인 간담으로 읽으면 안 됩니다. 대상은 공무원입니다.',
+  ev:['02-incheon-01']
+},
+{
+  i:3, name:'대전광역시', dept:'행정자치국 인사과', region:'충청',
+  grade:'B', budget:'5,249', budgetNote:'2026년 2회 추경 기준(기정 5,525)',
+  board:'부분 · 8·9월만', boardNote:'7월분 게시 없음',
+  q3b:'13건 1,978,900원', q3p:'미확인', triad:'부분(2자)',
+  tags:['gap','press'],
+  verdict:'B · 8·9월분 13건만 확인됩니다. 7월분 게시가 없고, 3분기 지출정보는 날짜 구간 조회를 마치지 못해 세부사업 누계만 확보했습니다.',
+  birth:'없음(8·9월) — 13건에 ‘생일·생신’이 0건입니다. 현금 지출은 8-28 부서원 결혼 100,000원 1건. 7월분은 게시 누락으로 확인할 수 없습니다.',
+  press:'있음 — 2건 90,000원. 8-21 미향 50,000원(2명), 9-15 자유대반점 40,000원(2명). 적요는 「지역언론인과 오찬간담회」·「내부동향 파악 및 여론수렴」이고 비목은 시책입니다.',
+  u50:'0건 — 8·9월 13건에 48만~50만 원 미만이 없습니다.',
+  award:'포상금 세부사업은 미확인입니다.',
+  reveal:'7월분 누락. 게시판은 8월분과 9월분만 열려 있습니다.',
+  cau:'전남광주 470,000원은 10월 사용분, 대전 2건은 3분기입니다. 기간을 섞으면 바로 반박당합니다. 인원·단가도 전남광주 1건 12명, 대전 2건 각 2명으로 다릅니다.',
+  ev:['03-daejeon-01','03-daejeon-02','03-daejeon-03','03-daejeon-04']
+},
+{
+  i:4, name:'세종특별자치시', dept:'기획조정실 운영지원과', region:'충청',
+  grade:'A', budget:'없음', budgetNote:'인사·포상 전용 시책비 없음 / 역점시책추진지원 59,370',
+  board:'있음 · 7·8·9월 전수', boardNote:'부서별 파일 전수 공개',
+  q3b:'전 부서 1,453건 132,931,158원', q3p:'인사관리 세부사업에 업무추진비 없음', triad:'3자(전수)',
+  tags:['triad','u50'],
+  verdict:'A · 인사 전담 과가 없어 전 부서 3분기 1,453건을 전수로 봤습니다. 예산서·게시판·지출이 3자로 성립하고, 인사·포상 목적 집행은 0건입니다.',
+  birth:'없음 — 전 부서 3분기 1,453건 전수에서 ‘생일·생신’이 0건입니다. 현금 30건은 대부분 경조사비 50,000원으로 규칙상 허용되는 지출입니다.',
+  press:'인사·포상 시책비 기준 0건입니다. 다만 대변인·비서실·의회 시책비로 언론·기자 관련 117건 11,032,800원이 따로 있습니다.',
+  u50:'3건 모두 단일 결제 — 조치원읍 480,000원(7월 읍정 현안), 다정동 493,000원(9월 통장협의회 급식), 482,000원(9월 추석 직원 격려 선물). 반복·분할이 아닙니다.',
+  award:'포상금(303-01) 3,000천원 + 민간인포상관리 2,430천원.',
+  reveal:'7·8·9월 부서별 파일 전수 공개.',
+  cau:'세종의 117건은 인사·포상 시책비가 아닙니다. ‘인사 시책비로 언론을 상대했나’와 ‘언론 대응 목적 자체가 문제인가’는 다른 질문입니다.',
+  ev:['04-sejong-01','04-sejong-02','04-sejong-03','04-sejong-04']
+},
+{
+  i:5, name:'충청북도', dept:'행정국 인사혁신과', region:'충청',
+  grade:'B', budget:'3,000', budgetNote:'시책추진업무추진비',
+  board:'없음', boardNote:'최신 2026년 1월분(2026-02-13 게시)',
+  q3b:'없음', q3p:'10건 903,500원', triad:'2자(예산서+지출정보)',
+  tags:['gap'],
+  verdict:'B · 인사혁신과 게시판이 2026년 1월분에서 멈춰 있습니다. 지출정보 10건 903,500원만 확인되는데, 적요가 「시책추진업무추진비 지출」로만 적혀 목적을 알 수 없습니다.',
+  birth:'확인 불가 — 3분기 게시물이 없습니다.',
+  press:'확인 불가 — 게시물이 없습니다.',
+  u50:'3분기 확인 불가(2026년 1월분 게시물은 124,000원 1건).',
+  award:'포상금 세부사업 없음 — 임용장·표창장 제작비 7,200천원(사무관리비)으로 처리합니다.',
+  reveal:'2~9월분 공백. 게시판 자체는 다른 부서가 정상 운영합니다.',
+  cau:'지출정보의 적요가 목적을 말해주지 않아 ‘언론인 간담 없음’으로 단정할 수 없습니다.',
+  ev:['05-chungbuk-01','05-chungbuk-02','05-chungbuk-03']
+},
+{
+  i:6, name:'충청남도', dept:'기획조정실 인사담당관', region:'충청',
+  grade:'C', budget:'2,880', budgetNote:'시책추진업무추진비',
+  board:'없음', boardNote:'최신 2025년 1분기(2025-04-15)',
+  q3b:'없음', q3p:'부서·세부사업 지출 화면 없음', triad:'사실상 1자',
+  tags:['gap'],
+  verdict:'C · 인사담당관 게시판이 2025년 1분기 이후 없고, 재정정보 공개 화면은 분야별 집계만 있어 부서·세부사업 단위 지출을 볼 수 없습니다.',
+  birth:'확인 불가', press:'확인 불가', u50:'확인 불가',
+  award:'포상금(303-01) 25,000천원 + 퇴직자 공로패 24,000천원.',
+  reveal:'게시판 중단. 지출정보 부서 단위 없음.',
+  cau:'충남은 ‘자료가 없어 판단 불가’이지, 지출이 없었다는 뜻이 아닙니다.',
+  ev:['06-chungnam-01','06-chungnam-02']
+},
+{
+  i:7, name:'경기도', dept:'자치행정국 인사과', region:'수도권',
+  grade:'C', budget:'미확인', budgetNote:'인사업무추진 173,000천원 중 시책 0',
+  board:'없음', boardNote:'작성자 ‘인사과’ 최신 2017-01-25',
+  q3b:'없음', q3p:'인사 세부사업 시책 0건', triad:'불가',
+  tags:['gap'],
+  verdict:'C · 인사과 업무추진비 공개가 2017년 1월을 마지막으로 끊겼습니다. 인사 세부사업 지출은 사무관리비·행사실비지원금뿐이고 시책비 집행은 0건으로 나옵니다.',
+  birth:'판단 불가', press:'판단 불가', u50:'판단 불가',
+  award:'미확인.',
+  reveal:'게시판 중단. 예산서상 시책 편성 위치도 확인이 필요합니다.',
+  cau:'‘경기도는 생일 격려금을 준다/안 준다’ 어느 쪽으로도 쓸 수 없습니다.',
+  ev:['07-gyeonggi-01']
+},
+{
+  i:8, name:'강원특별자치도', dept:'행정국 총무과', region:'강원',
+  grade:'C', budget:'미확인', budgetNote:'원본 미확인',
+  board:'미확인', boardNote:'도청 업무추진비 게시판 자체 미발견',
+  q3b:'미확인', q3p:'부서·통계목 단위만', triad:'부분(시스템만)',
+  tags:['gap'],
+  verdict:'C · 도청 업무추진비 게시판 자체를 찾지 못했습니다. 업무추진비 공개 조례안이 2026-10-23 발의된 상태입니다. 세입세출 계약정보공개시스템에는 부서·세부사업·통계목 단위만 있습니다.',
+  birth:'판단 불가', press:'판단 불가', u50:'판단 불가',
+  award:'미확인',
+  reveal:'게시판 미확인.',
+  cau:'조례안이 발의 상태라는 것은 아직 공개 규칙이 없다는 뜻으로, 집행이 없었다는 뜻이 아닙니다.',
+  ev:['08-gangwon-01']
+},
+{
+  i:9, name:'부산광역시', dept:'행정자치국 인사과', region:'영남',
+  grade:'B', budget:'9,400', budgetNote:'6,700 + 2,700 / 인사과 203-03 전체 17,400',
+  board:'형식만 · 문서보안 잠금', boardNote:'2026-10-01 게시, 첨부 xlsx DRMONE',
+  q3b:'열람 불가(문서보안)', q3p:'2건 960,000원 (7/29·8/12 각 480,000원)', triad:'2자(예산서+지출정보)',
+  tags:['drm','rep48','u50'],
+  verdict:'B · 게시글은 2026-10-01 올라왔지만 첨부 xlsx(22KB)가 문서보안(DRMONE)으로 잠겨 내려받아도 열리지 않습니다. 지출정보 2건 960,000원만 확인됩니다.',
+  birth:'인사·포상 시책비 기준 0건. 생일 관련 예산은 포상금(303-01) 물품 — 「직원생일축하품지원」 160,000천원, 「공무인력생일축하물품지원」 12,500천원입니다. 집행·지급 방식은 미확인입니다.',
+  press:'없음 — 2건 모두 ‘인사교류 활성화 추진을 위한 간담회’입니다.',
+  u50:'480,000원 2건, 같은 목적으로 약 2주 간격(7/29·8/12). 확인된 15곳 가운데 같은 부서가 48만 원대를 되풀이한 유일한 사례입니다.',
+  award:'포상금(303-01) 1,724,500천원(생일축하품 160,000 포함). 인사 시책비와 분리 편성돼 있습니다.',
+  reveal:'3분기 파일을 형식상 게시했지만 잠겨 있어 실질 열람이 불가능합니다. 2026년 본예산 64쪽과 3회 추경 6쪽은 203-03 변동이 없음을 확인했습니다.',
+  cau:'「부산은 생일 격려 예산이 없다」도 「현금으로 준다」도 틀립니다. 편성된 것은 물품이고 집행은 확인되지 않았습니다. 2-02 캡처는 지급일자·금액 열이 오른쪽 스크롤 밖이어서 금액은 지출정보 원문으로 확인했습니다.',
+  ev:['09-busan-01','09-busan-02']
+},
+{
+  i:10, name:'대구광역시', dept:'행정국 인사혁신과', region:'영남',
+  grade:'B', budget:'3,310', budgetNote:'「공정한 인사관리」 = 인사업무추진 2,210 + 인력관리업무추진 1,100',
+  board:'있음 · 정상 열람', boardNote:'2026-10-20 게시',
+  q3b:'19건 2,064,700원', q3p:'건별 미조회', triad:'2자(예산서+게시판)',
+  tags:[],
+  verdict:'B · 게시글 2026-10-20, 첨부 xlsx 정상 열람. 19건 2,064,700원(전부 카드). 건별 지출정보는 조회하지 않았습니다. 예산서 32쪽으로 편성액 3,310천원을 확인했습니다.',
+  birth:'없음 — 19건에 ‘생일·생신’이 0건입니다.',
+  press:'없음 — 19건 전부 인사·교육·후생·부서원 격려입니다.',
+  u50:'48만 원대 0건. 48,500~49,300원은 5만 원 미만 소액 다과가 월 3~4회 반복되는 유형으로, 같은 구간이 아닙니다.',
+  award:'표창패 등 제작 16,320천원(일반운영비). 별도 포상금 세부사업은 미확인.',
+  reveal:'표본 가운데 게시와 열람이 가장 깔끔합니다.',
+  cau:'‘솔토 외 1’(192,100원)·‘침산곤지곤지 외’(223,100원) 같은 다중 업체 묶음 표기는 분할로 단정할 수 없습니다.',
+  ev:['10-daegu-01']
+},
+{
+  i:11, name:'울산광역시', dept:'총무과(인사·포상·인사위 통합)', region:'영남',
+  grade:'B', budget:'189,500', budgetNote:'인사 단위 203-03 없음 / 총무과 「시정주요시책 추진 및 의전행사 수행」',
+  board:'일자별 상시 공개', boardNote:'2,268건(12-04 기준)',
+  q3b:'인사 단위 분리 불가', q3p:'별도 화면 미확인', triad:'부분(구조상 불가)',
+  tags:['split'],
+  verdict:'B · 인사·포상이 총무과에 통합돼 인사 단위 시책비 항목이 없습니다(예산서 2쪽으로 확인). 부서장 업무추진비를 일자별로 공개하지만 부서·사용자 단위 상세에서만 갈려 인사 몫만 떼어낼 수 없습니다.',
+  birth:'확인 불가 — 인사 관련 격려는 총무과 통합 시책비로 집행되는 구조입니다.',
+  press:'확인 불가', u50:'확인 불가',
+  award:'인사 단위 303-01 34,200천원 + 후생복지 단위 413,000천원(모범공무원 격려견학·직장동호회·하계휴양비).',
+  reveal:'일자별로 공개합니다. 문제는 공개 여부가 아니라 부서 단위 분리입니다.',
+  cau:'「울산은 공개를 안 한다」가 아닙니다. 자료는 있고 인사 단위로 떼어낼 수 없는 경우입니다.',
+  ev:['11-ulsan-01']
+},
+{
+  i:12, name:'경상북도', dept:'안전행정실 인재복지과', region:'영남',
+  grade:'B', budget:'미확인', budgetNote:'원본 미확인',
+  board:'7월분만', boardNote:'2026-08-10 게시 · 8·9월분 없음',
+  q3b:'7월 4건 304,100원', q3p:'미확인', triad:'1자(7월분만)',
+  tags:['gap'],
+  verdict:'B · 인재복지과 7월분 4건 304,100원(재원 전부 ‘시책’)만 공개돼 있습니다. 8·9월분이 없고, 구 인사과 게시판은 2024-05-09 이후 멈춰 있습니다.',
+  birth:'없음(7월분) — 4건에 ‘생일’이 0건입니다.',
+  press:'없음(7월분) — 4건 전부 인사·인재채용 관계자 현안 논의입니다.',
+  u50:'없음(7월분) — 최대 113,400원입니다.',
+  award:'미확인',
+  reveal:'3분기 2/3이 공개되지 않았습니다.',
+  cau:'8·9월분이 없으므로 ‘경북은 3분기 내내 없었다’로 쓸 수 없습니다.',
+  ev:['12-gyeongbuk-01','12-gyeongbuk-02']
+},
+{
+  i:13, name:'경상남도', dept:'행정국 인사과', region:'영남',
+  grade:'B', budget:'미확인', budgetNote:'시책비 세부 편성액 미확인',
+  board:'있음 · 2026-10-25', boardNote:'1분기분은 2026-09-15에 5개월 지연 게시',
+  q3b:'11건 1,810,600원', q3p:'미확인', triad:'1자(게시판)',
+  tags:['u50'],
+  verdict:'B · 게시글 2026-10-25, 11건 1,810,600원. 1분기분을 2026-09-15에야 올려 분기별 공개 시점이 고르지 않습니다. 시책비 세부 편성액은 확인하지 못했습니다.',
+  birth:'없음 — 11건에 ‘생일’이 0건입니다. 부서원 격려 다과·오찬은 있으나 생일 명목이 아닙니다.',
+  press:'없음 — 11건 전부 인사·채용·교육·후생·부서원 격려입니다.',
+  u50:'483,000원 1건(9/23 원조판문점, 부서원 격려 오찬). 8/19 동일 목적 다과 2건(120,000+44,500원)은 분할 가능성이 있으나 단정하지 않습니다.',
+  award:'「유공자 부상품 및 우수 공무원 시상금 지급」 1억7,445만 원(2025-12-02 도의회 예산 심사 제안설명).',
+  reveal:'1분기분 5개월 지연 게시.',
+  cau:'8/19 다과 2건을 분할이라고 쓰면 안 됩니다. 가능성까지만 말할 수 있습니다.',
+  ev:['13-gyeongnam-01']
+},
+{
+  i:14, name:'전북특별자치도', dept:'총무과 중심', region:'호남',
+  grade:'C', budget:'미확인', budgetNote:'원본 미확인',
+  board:'인사과 명의 0건', boardNote:'게시판 전체 19,669건 일일 공개',
+  q3b:'인사 단위 분리 불가', q3p:'미확인', triad:'불가',
+  tags:['split'],
+  verdict:'C · 작성자 ‘인사과’ 게시물이 0건입니다. 도지사·부지사 9월분과 총무과장 월별 자료는 있지만 인사 기능이 총무과에 섞여 있어 인사 시책비만 골라낼 수 없습니다.',
+  birth:'확인 불가', press:'확인 불가', u50:'확인 불가',
+  award:'미확인',
+  reveal:'일일 공개 19,669건. 인사과 명의만 0건입니다.',
+  cau:'「전북은 인사 업무추진비를 안 쓴다」가 아니라 「인사과 명의 게시물이 없다」입니다.',
+  ev:['14-jeonbuk-01']
+},
+{
+  i:15, name:'제주특별자치도', dept:'특별자치행정국 총무과', region:'제주',
+  grade:'B', budget:'미확인', budgetNote:'원본 미확인',
+  board:'있음 · 7·8·9월', boardNote:'9월분은 ‘정정’ 파일로 교체 게시',
+  q3b:'파일 단위 미확인', q3p:'미확인', triad:'월별 게시만',
+  tags:[],
+  verdict:'B · 7월(2026-08-10)·8월(09-10)·9월(10-08) 월별 게시. 9월분을 ‘정정’ 파일로 교체 게시했고 사유는 확인되지 않았습니다. 파일 단위 집행내역은 확인하지 못했습니다.',
+  birth:'확인 불가', press:'확인 불가', u50:'확인 불가',
+  award:'미확인',
+  reveal:'월 종료 후 10일 이내 게시. 2018.10~2022.12 총무과 장기 미공개 이력(2023년 보도)이 있습니다.',
+  cau:'9월 ‘정정’ 사유를 모르는 채 정정 전후 차이를 추정하면 안 됩니다.',
+  ev:['15-jeju-01']
+}
+];
+
+const TAGL = {triad:['3자 성립','green'], birth:['생일 현금','red'], press:['언론인 간담','red'], u50:['48만 원대','blue'], drm:['문서보안','red'], gap:['게시 누락','blue'], split:['분리 불가','blue'], rep48:['48만 원대 반복','red']};
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const won = n => Number(n).toLocaleString('ko-KR');
+
+let openIdx = null;
+
+function flags(r){
+  return r.tags.map(t => TAGL[t] ? `<span class="badge ${TAGL[t][1]}">${TAGL[t][0]}</span>` : '').join('');
+}
+
+function detailHTML(r){
+  const evs = r.ev && r.ev.length ? `<div class="evlist">${r.ev.map(k=>`<button type="button" class="evbtn" data-ev="${k}" aria-label="${esc(evTitle(k))} 크게 보기"><img src="${evThumb(k)}" alt="${esc(evTitle(k))}" draggable="false" loading="lazy"><span>${esc(evTitle(k))}</span></button>`).join('')}</div>` : '';
+  return `
+    <p class="verdict">${esc(r.verdict)}</p>
+    <dl>
+      <dt>생일 격려품</dt><dd>${esc(r.birth)}</dd>
+      <dt>언론인 간담</dt><dd>${esc(r.press)}</dd>
+      <dt>48만~49만 원대</dt><dd>${esc(r.u50)}</dd>
+      <dt>포상 예산</dt><dd>${esc(r.award)}</dd>
+      <dt>공개 실태</dt><dd>${esc(r.reveal)}</dd>
+    </dl>
+    <div class="cau"><b>비교 주의</b> · ${esc(r.cau)}</div>
+    ${evs}
+    ${r.evNote ? `<p class="evnote">${esc(r.evNote)}</p>` : ''}
+    <p class="evnote">증거 화면은 조회 시점의 누리집 화면입니다. 지자체명은 화면에 나온 그대로 두었습니다.</p>`;
+}
+
+function render(){
+  const reg = $('f-region').value, gr = $('f-grade').value, cs = $('f-case').value, q = $('f-q').value.trim();
+  const rows = ROWS.filter(r => (!reg || r.region === reg) && (!gr || r.grade === gr) && (!cs || r.tags.includes(cs)) && (!q || (r.name + ' ' + r.dept).includes(q)));
+  $('count').innerHTML = `<b>${rows.length}곳</b> 표시 · 16곳 가운데`;
+  $('tb').innerHTML = rows.map(r => `
+    <tr class="row" data-i="${r.i}" tabindex="0" role="button" aria-expanded="false" aria-label="${esc(r.name)} 상세 보기">
+      <td class="c-name"><span class="nm">${esc(r.name)}${r.sub ? ' <span class="tiny">('+esc(r.sub)+')</span>' : ''}</span><span class="dp">${esc(r.dept)}</span></td>
+      <td class="c-grade"><span class="g ${r.grade}">${r.grade}</span></td>
+      <td class="c-budget num${/^[\d,]+$/.test(r.budget) ? ' isnum' : ''}">${esc(r.budget)}</td>
+      <td class="c-board">${esc(r.board)}<span class="tiny"> · ${esc(r.boardNote)}</span></td>
+      <td class="c-b">${esc(r.q3b)}</td>
+      <td class="c-p">${esc(r.q3p)}</td>
+      <td class="c-flag"><div class="flags">${flags(r)}</div><span class="chev" aria-hidden="true">▾</span></td>
+    </tr>`).join('');
+  openIdx = null;
+}
+
+function toggle(tr){
+  const i = Number(tr.dataset.i);
+  const next = tr.nextElementSibling;
+  if (openIdx === i && next && next.classList.contains('gd')) {
+    next.remove(); tr.setAttribute('aria-expanded','false'); openIdx = null; return;
+  }
+  document.querySelectorAll('tr.gd').forEach(x=>x.remove());
+  document.querySelectorAll('tr.row').forEach(x=>x.setAttribute('aria-expanded','false'));
+  const r = ROWS.find(x=>x.i===i);
+  const gd = document.createElement('tr');
+  gd.className = 'gd';
+  gd.innerHTML = `<td colspan="7">${detailHTML(r)}</td>`;
+  tr.after(gd);
+  tr.setAttribute('aria-expanded','true');
+  openIdx = i;
+  gd.querySelectorAll('.evbtn').forEach(b => b.addEventListener('click', e => { e.stopPropagation(); openLB(b.dataset.ev); }));
+}
+
+$('tb').addEventListener('click', e => {
+  const tr = e.target.closest('tr.row'); if (tr) toggle(tr);
+});
+$('tb').addEventListener('keydown', e => {
+  const tr = e.target.closest('tr.row');
+  if (tr && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); toggle(tr); }
+});
+['f-region','f-grade','f-case'].forEach(k => $(k).addEventListener('change', render));
+$('f-q').addEventListener('input', render);
+$('f-reset').addEventListener('click', () => { $('f-region').value=''; $('f-grade').value=''; $('f-case').value=''; $('f-q').value=''; render(); });
+render();
+
+// 요약 카드 → 필터
+document.querySelectorAll('.issue').forEach(b => b.addEventListener('click', () => {
+  $('f-case').value = b.dataset.case; $('f-region').value=''; $('f-grade').value=''; $('f-q').value='';
+  render();
+  $('compare').scrollIntoView({behavior:'smooth', block:'start'});
+}));
+
+// 갤러리
+(function(){
+  const groups = [
+    ['서울특별시', ['01-seoul-01','01-seoul-02','01-seoul-03']],
+    ['인천광역시', ['02-incheon-01']],
+    ['경기도', ['07-gyeonggi-01']],
+    ['강원특별자치도', ['08-gangwon-01']],
+    ['대전광역시', ['03-daejeon-01','03-daejeon-02','03-daejeon-03','03-daejeon-04']],
+    ['세종특별자치시', ['04-sejong-01','04-sejong-02','04-sejong-03','04-sejong-04']],
+    ['충청북도', ['05-chungbuk-01','05-chungbuk-02','05-chungbuk-03']],
+    ['충청남도', ['06-chungnam-01','06-chungnam-02']],
+    ['부산광역시', ['09-busan-01','09-busan-02']],
+    ['대구광역시', ['10-daegu-01']],
+    ['울산광역시', ['11-ulsan-01']],
+    ['경상북도', ['12-gyeongbuk-01','12-gyeongbuk-02']],
+    ['경상남도', ['13-gyeongnam-01']],
+    ['전북특별자치도', ['14-jeonbuk-01']],
+    ['제주특별자치도', ['15-jeju-01']]
+  ];
+  let n = 0;
+  const html = groups.map(([org, ks]) => {
+    n += ks.length;
+    return `<h3 class="gal-org">${esc(org)}<span class="r">${ks.length}장</span></h3><div class="gal">` +
+      ks.map(k => `<figure><button type="button" data-ev="${k}" aria-label="${esc(evTitle(k))} 크게 보기"><img src="${evThumb(k)}" alt="${esc(evTitle(k))}" draggable="false" loading="lazy"></button><figcaption><b>${esc(evTitle(k))}</b>${esc(org)} · 2026년 12월 조회</figcaption></figure>`).join('') + '</div>';
+  }).join('');
+  $('galbox').innerHTML = html;
+  document.querySelectorAll('#galbox [data-ev]').forEach(b => b.addEventListener('click', () => openLB(b.dataset.ev)));
+})();
+
+// 라이트박스
+let LBORDER = ['01-seoul-01','01-seoul-02','01-seoul-03','02-incheon-01','07-gyeonggi-01','08-gangwon-01','03-daejeon-01','03-daejeon-02','03-daejeon-03','03-daejeon-04','04-sejong-01','04-sejong-02','04-sejong-03','04-sejong-04','05-chungbuk-01','05-chungbuk-02','05-chungbuk-03','06-chungnam-01','06-chungnam-02','09-busan-01','09-busan-02','10-daegu-01','11-ulsan-01','12-gyeongbuk-01','12-gyeongbuk-02','13-gyeongnam-01','14-jeonbuk-01','15-jeju-01'];
+let lbIdx = 0;
+function showLB(k){
+  lbIdx = Math.max(0, LBORDER.indexOf(k));
+  const e = EV[k]; if (!e) return;
+  $('lb-img').src = e.src;
+  $('lb-img').alt = e.t;
+  $('lb-ttl').textContent = e.t;
+  $('lb-cap').textContent = '© 취재N (reportn.co.kr) · ' + e.t + ' — 2026년 12월 조회 화면';
+}
+function openLB(k){
+  showLB(k);
+  $('lb').classList.add('on');
+  document.body.style.overflow = 'hidden';
+}
+function closeLB(){
+  $('lb').classList.remove('on');
+  $('lb-img').src = '';
+  document.body.style.overflow = '';
+}
+$('lb-close').addEventListener('click', closeLB);
+$('lb').addEventListener('click', e => { if (e.target === $('lb')) closeLB(); });
+$('lb-prev').addEventListener('click', () => { lbIdx = (lbIdx - 1 + LBORDER.length) % LBORDER.length; showLB(LBORDER[lbIdx]); });
+$('lb-next').addEventListener('click', () => { lbIdx = (lbIdx + 1) % LBORDER.length; showLB(LBORDER[lbIdx]); });
+document.addEventListener('keydown', e => {
+  if (!$('lb').classList.contains('on')) return;
+  if (e.key === 'Escape') closeLB();
+  if (e.key === 'ArrowLeft') $('lb-prev').click();
+  if (e.key === 'ArrowRight') $('lb-next').click();
+});
+</script>
+<script>
+/* 취재N: 본문 드래그·우클릭 복사 방지 (검색 입력창·링크·버튼·이미지 확대는 정상 동작) */
+(function(){
+  var OK = 'input,textarea,select,button,a,[contenteditable="true"]';
+  document.addEventListener('contextmenu', function(e){
+    var t = e.target && e.target.closest ? e.target.closest(OK) : null;
+    if (!t) e.preventDefault();
+  });
+  document.addEventListener('copy', function(e){
+    var t = e.target;
+    if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA')) return;
+    e.preventDefault();
+  });
+  document.addEventListener('dragstart', function(e){
+    if (e.target && e.target.tagName === 'IMG') e.preventDefault();
+  });
+})();
+</script>
+</body>
+</html>
