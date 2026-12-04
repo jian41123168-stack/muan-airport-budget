@@ -98,6 +98,10 @@ tbody tr.row:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
 .badge.blue{background:var(--navy-soft);color:var(--navy)}
 .chev{display:inline-block;color:var(--muted);font-size:12px;margin-left:5px;transition:transform .15s ease}
 tr.row[aria-expanded="true"] .chev{transform:rotate(180deg)}
+@media (min-width:761px){
+  .c-flag{position:relative;padding-right:22px;min-width:196px}
+  .c-flag .chev{position:absolute;right:7px;top:12px;margin:0}
+}
 tr.gd td{background:var(--bg);padding:14px 16px 18px;font-size:14px}
 .gd .verdict{font-weight:700;margin:0 0 10px;line-height:1.55}
 .gd dl{display:grid;grid-template-columns:112px 1fr;gap:7px 14px;margin:0 0 12px}
