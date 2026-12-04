@@ -119,6 +119,7 @@ tr.gd td{background:var(--bg);padding:14px 16px 18px;font-size:14px}
 /* 증거 갤러리 */
 .gal-org{margin:18px 0 6px;font-size:15px;font-weight:700;display:flex;align-items:baseline;gap:8px}
 .gal-org .r{font-size:12px;font-weight:400;color:var(--muted)}
+.galnote{font-size:12.5px;color:var(--muted);margin:0 0 10px}
 .gal{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .gal figure{margin:0;background:var(--paper);border:1px solid var(--line);border-radius:8px;overflow:hidden}
 .gal button{display:block;width:100%;padding:0;border:none;background:none;cursor:zoom-in;border-radius:0}
@@ -750,12 +751,11 @@ document.querySelectorAll('.issue').forEach(b => b.addEventListener('click', () 
     ['제주특별자치도', ['15-jeju-01']]
   ];
   let n = 0;
-  const html = groups.map(([org, ks]) => {
-    n += ks.length;
-    return `<h3 class="gal-org">${esc(org)}<span class="r">${ks.length}장</span></h3><div class="gal">` +
-      ks.map(k => `<figure><button type="button" data-ev="${k}" aria-label="${esc(evTitle(k))} 크게 보기"><img src="${evThumb(k)}" alt="${esc(evTitle(k))}" draggable="false" loading="lazy"></button><figcaption><b>${esc(evTitle(k))}</b>${esc(org)} · 2026년 12월 조회</figcaption></figure>`).join('') + '</div>';
-  }).join('');
-  $('galbox').innerHTML = html;
+  const items = groups.map(([org, ks]) => { n += ks.length; return ks.map(k => ({k, org})); }).flat();
+  const html = `<div class="gal">` + items.map(({k, org}) =>
+    `<figure><button type="button" data-ev="${k}" aria-label="${esc(evTitle(k))} 크게 보기"><img src="${evThumb(k)}" alt="${esc(evTitle(k))}" draggable="false" loading="lazy"></button><figcaption><b>${esc(evTitle(k))}</b>${esc(org)} · 2026년 12월 조회</figcaption></figure>`).join('') + '</div>';
+  $('galbox').insertAdjacentHTML('afterbegin', `<p class="galnote">모두 ${n}장 · 지자체 순서</p>`);
+  $('galbox').insertAdjacentHTML('beforeend', html);
   document.querySelectorAll('#galbox [data-ev]').forEach(b => b.addEventListener('click', () => openLB(b.dataset.ev)));
 })();
 
