@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>목포 AI 데이터센터 주민 의견서 도우미 | 목포시 공고 제2026-1600호</title>
+  <meta name="description" content="목포시 연산동 1239-2 AI 데이터센터 증축(10MW→40MW) 사전고지 주민 의견서를 1분 만에 작성하고 제출처까지 바로 확인하세요. 마감: 2026년 12월 16일" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="목포 AI 데이터센터 주민 의견서 도우미 (12월 16일 마감)" />
+  <meta property="og:description" content="체크만 하면 의견서 초안이 자동 완성됩니다. 복사·A4 인쇄·제출처 안내까지 한 번에 확인하세요." />
+  <meta property="og:url" content="https://jian41123168-stack.github.io/muan-airport-budget/mokpo-aidc-opinion/" />
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --navy: #14284b;
+      --navy-soft: #eef3fb;
+      --accent: #c94a29;
+      --accent-soft: #fdf0ec;
+      --green: #166534;
+      --green-soft: #ecfdf3;
+      --text: #1b2230;
+      --muted: #5b6577;
+      --border: #dce2ec;
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 20px 16px 64px;
+    }
+    .hero {
+      background: linear-gradient(135deg, #14284b 0%, #203c6e 100%);
+      color: #fff;
+      border-radius: 20px;
+      padding: 26px 22px;
+      margin-bottom: 18px;
+      box-shadow: 0 10px 24px rgba(20, 40, 75, 0.14);
+    }
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.16);
+      color: #fff;
+    }
+    .badge.urgent {
+      background: #e14b2a;
+      color: #fff;
+    }
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: 24px;
+      line-height: 1.35;
+      letter-spacing: -0.02em;
+    }
+    .hero p {
+      margin: 0;
+      font-size: 15.5px;
+      color: #e4ecfa;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    }
+    .step-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 14px;
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--navy);
+      letter-spacing: -0.01em;
+    }
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+    .facts {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      font-size: 15px;
+    }
+    .fact-row {
+      display: flex;
+      gap: 10px;
+      padding: 10px 12px;
+      background: #f9fafc;
+      border-radius: 10px;
+      border: 1px solid #edf0f5;
+    }
+    .fact-label {
+      min-width: 92px;
+      font-weight: 700;
+      color: var(--navy);
+      flex-shrink: 0;
+    }
+    .warn-box {
+      margin-top: 12px;
+      padding: 12px 14px;
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+      font-size: 14.5px;
+      font-weight: 600;
+      color: #7c2410;
+    }
+    .check-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 14px;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      background: #fff;
+    }
+    .check-item:has(input:checked) {
+      border-color: var(--navy);
+      background: var(--navy-soft);
+    }
+    .check-item input[type="checkbox"] {
+      width: 22px;
+      height: 22px;
+      margin-top: 2px;
+      accent-color: var(--navy);
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+    .check-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 3px;
+    }
+    .check-desc {
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    @media (max-width: 560px) {
+      .grid-2 { grid-template-columns: 1fr; }
+    }
+    label.field-label {
+      display: block;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+    input[type="text"], textarea {
+      width: 100%;
+      padding: 12px 14px;
+      font-size: 15.5px;
+      font-family: inherit;
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      background: #fff;
+      color: var(--text);
+    }
+    input[type="text"]:focus, textarea:focus {
+      outline: none;
+      border-color: var(--navy);
+    }
+    textarea {
+      min-height: 90px;
+      resize: vertical;
+    }
+    .preview-box {
+      background: #fcfcfd;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 18px 16px;
+      font-size: 14.8px;
+      white-space: pre-wrap;
+      line-height: 1.72;
+      color: #111827;
+      font-family: inherit;
+    }
+    .btn-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    @media (max-width: 520px) {
+      .btn-row { grid-template-columns: 1fr; }
+    }
+    button, .btn-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      font-size: 16px;
+      font-weight: 800;
+      font-family: inherit;
+      cursor: pointer;
+      text-decoration: none;
+      border: none;
+      transition: transform 0.08s ease, opacity 0.15s ease;
+    }
+    button:active, .btn-link:active { transform: scale(0.99); }
+    .btn-primary {
+      background: var(--navy);
+      color: #fff;
+    }
+    .btn-secondary {
+      background: #eef2f7;
+      color: var(--navy);
+      border: 1.5px solid #cbd5e1;
+    }
+    .btn-accent {
+      background: var(--green);
+      color: #fff;
+    }
+    .submit-box {
+      background: var(--green-soft);
+      border: 1.5px solid #bbf7d0;
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+    .submit-box h3 {
+      margin: 0 0 8px;
+      font-size: 17px;
+      color: var(--green);
+    }
+    .addr-line {
+      font-size: 16px;
+      font-weight: 800;
+      color: #111827;
+      background: #fff;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid #d1fae5;
+      margin: 8px 0 12px;
+    }
+    .small-note {
+      font-size: 13.8px;
+      color: var(--muted);
+      margin: 8px 0 0;
+    }
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      transform: translateX(-50%) translateY(16px);
+      background: #111827;
+      color: #fff;
+      padding: 12px 20px;
+      border-radius: 999px;
+      font-size: 14.5px;
+      font-weight: 700;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.2s ease;
+      z-index: 999;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.22);
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+    footer {
+      text-align: center;
+      font-size: 13.5px;
+      color: var(--muted);
+      margin-top: 26px;
+    }
+    footer a { color: var(--navy); font-weight: 700; text-decoration: none; }
+
+    /* 인쇄용 스타일: 의견서 본문만 깔끔하게 A4 1장 출력 */
+    .print-only { display: none; }
+    @media print {
+      body { background: #fff; }
+      .no-print { display: none !important; }
+      .print-only {
+        display: block !important;
+        padding: 18mm 16mm;
+        font-size: 11.5pt;
+        line-height: 1.75;
+        color: #000;
+        white-space: pre-wrap;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap no-print">
+    <section class="hero">
+      <div class="badge-row">
+        <span class="badge urgent" id="ddayBadge">마감 2026. 12. 16.(수)</span>
+        <span class="badge">목포시 공고 제2026-1600호</span>
+      </div>
+      <h1>목포 AI 데이터센터(연산동 1239-2)<br>주민 의견서 1분 작성 도우미</h1>
+      <p>어렵게 처음부터 쓰지 않으셔도 됩니다. 걱정되는 항목만 고르면 공식 의견서가 바로 완성되고, 어디로 보내야 하는지도 한눈에 볼 수 있어요.</p>
+    </section>
+
+    <section class="card">
+      <h2 class="step-title"><span class="step-num">i</span>지금 의견 받는 사업이 뭔가요?</h2>
+      <div class="facts">
+        <div class="fact-row"><span class="fact-label">시설·위치</span><span><strong>방송통신시설(AI 데이터센터)</strong> · 목포시 연산동 1239-2 (주5동 증축, 2층 높이 18m)</span></div>
+        <div class="fact-row"><span class="fact-label">규모</span><span><strong>현재 10MW, 추후 40MW까지 증설 예정</strong> (연면적 6,513.34㎡)</span></div>
+        <div class="fact-row"><span class="fact-label">법적 근거</span><span>「목포시 갈등유발 예상시설 사전고지 조례」 제3조·제6조·제7조</span></div>
+        <div class="fact-row"><span class="fact-label">제출 기한</span><span><strong>2026년 12월 2일 ~ 12월 16일(수)</strong></span></div>
+        <div class="fact-row"><span class="fact-label">담당 부서</span><span>목포시 건축행정과 건축허가팀 (☎ 061-270-8050)</span></div>
+      </div>
+      <div class="warn-box">
+        ⚠️ 공고문 유의사항: "제출기한 내 의견서가 없을 시 의견이 없는 것으로 간주함." (기한 안에 의견이 접수되어야 시가 검토하고 조례 제7조에 따라 처리 결과를 알릴 의무가 생깁니다.)
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="step-title"><span class="step-num">1</span>걱정되거나 확인받고 싶은 점을 고르세요</h2>
+      <div class="check-list" id="topicList">
+        <label class="check-item">
+          <input type="checkbox" value="power" checked />
+          <div>
+            <div class="check-title">🔌 전력 공급·154kV 송전선로 및 변전소 안전 공개</div>
+            <div class="check-desc">현재 10MW에서 추후 40MW 증설 시 필요한 전력 선로(154kV 지중관로 등)·변전소 경과지와 전자파·굴착 안전 대책을 주민에게 공개·검증해 달라는 의견</div>
+          </div>
+        </label>
+        <label class="check-item">
+          <input type="checkbox" value="notice" checked />
+          <div>
+            <div class="check-title">📢 사전고지 통지 이행 확인 및 주민설명회 요청</div>
+            <div class="check-desc">조례 제6조에 따른 동 주민센터·반경 500m 이내 300세대 이상 공동주택·동장·통장 서면 통지가 빠짐없이 이뤄졌는지 확인하고, 주민설명회를 열어 달라는 의견</div>
+          </div>
+        </label>
+        <label class="check-item">
+          <input type="checkbox" value="env" />
+          <div>
+            <div class="check-title">🌡️ 24시간 냉각설비 소음·진동·폐열 영향 검증</div>
+            <div class="check-desc">주거지·인근 학교와의 이격거리, 냉각팬·비상발전기 소음·진동·열섬·폐열 영향 검토 자료를 공개하고 저감 대책을 마련해 달라는 의견</div>
+          </div>
+        </label>
+        <label class="check-item">
+          <input type="checkbox" value="safety" />
+          <div>
+            <div class="check-title">🔥 화재·배터리·비상발전기 및 용수 안전대책</div>
+            <div class="check-desc">고용량 전력·배터리·디젤 비상발전기 화재 예방 및 소방 대응 계획, 상하수도·냉각수 처리 기준을 구체적으로 검증해 달라는 의견</div>
+          </div>
+        </label>
+        <label class="check-item">
+          <input type="checkbox" value="process" />
+          <div>
+            <div class="check-title">🏛️ 인허가 경위 공개 및 조례 제7조 처리결과 통지</div>
+            <div class="check-desc">기존 허가 변경·증축 접수 경위를 투명하게 공개하고, 제출한 의견의 반영 여부와 처리 결과를 조례 제7조에 따라 서면으로 회신해 달라는 의견</div>
+          </div>
+        </label>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="step-title"><span class="step-num">2</span>제출자 정보와 추가 의견 (선택)</h2>
+      <div class="grid-2" style="margin-bottom:12px;">
+        <div>
+          <label class="field-label" for="userName">이름 (또는 단체명)</label>
+          <input type="text" id="userName" placeholder="예: 홍길동 (비워두면 인쇄 후 손글씨)" />
+        </div>
+        <div>
+          <label class="field-label" for="userPhone">연락처</label>
+          <input type="text" id="userPhone" placeholder="예: 010-0000-0000" />
+        </div>
+      </div>
+      <div style="margin-bottom:12px;">
+        <label class="field-label" for="userAddr">주소 (동 이름 또는 도로명 주소)</label>
+        <input type="text" id="userAddr" placeholder="예: 전남 목포시 연산동 OO아파트 O동 OOO호" />
+      </div>
+      <div>
+        <label class="field-label" for="userExtra">더 하고 싶은 말씀이 있다면 적어주세요</label>
+        <textarea id="userExtra" placeholder="예: 인근 아이들 통학로 안전과 공사 차량 통행 대책도 꼭 함께 확인해 주세요."></textarea>
+      </div>
+      <p class="small-note">※ 입력하신 정보는 서버로 저장되지 않고, 지금 보고 계신 화면 안에서만 의견서 문장을 만드는 데 쓰입니다.</p>
+    </section>
+
+    <section class="card">
+      <h2 class="step-title"><span class="step-num">3</span>완성된 의견서 (복사 또는 A4 인쇄)</h2>
+      <div class="preview-box" id="previewText"></div>
+      <div class="btn-row">
+        <button type="button" class="btn-primary" id="copyBtn">📋 의견서 전체 복사하기</button>
+        <button type="button" class="btn-secondary" id="printBtn">🖨️ A4 인쇄 / PDF 저장</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="step-title"><span class="step-num">4</span>어디로, 어떻게 제출하나요?</h2>
+
+      <div class="submit-box">
+        <h3>📮 공식 제출처 (공고문 안내: 방문 또는 우편)</h3>
+        <div class="addr-line" id="officeAddr">(58613) 전남 목포시 양을로 203, 목포시청 건축행정과 건축허가팀 (민원동 2층)</div>
+        <div class="btn-row" style="margin-top:0;">
+          <button type="button" class="btn-accent" id="copyAddrBtn">📍 제출처 주소 복사</button>
+          <a class="btn-link btn-secondary" href="tel:061-270-8050">📞 건축허가팀 전화 (061-270-8050)</a>
+        </div>
+        <p class="small-note">• 우편으로 보내실 때는 <strong>12월 16일(수) 마감</strong>에 늦지 않도록 가급적 <strong>등기우편</strong>으로 발송하시고, 도착 여부를 061-270-8050으로 확인해 두시면 안전합니다.<br>• 방문 제출 시에는 위 <strong>A4 인쇄</strong> 버튼으로 뽑아 서명한 뒤 민원동 2층 건축행정과에 접수하시면 됩니다.</p>
+      </div>
+
+      <div style="padding:14px; background:#f8fafc; border:1px solid var(--border); border-radius:12px;">
+        <strong style="color:var(--navy); display:block; margin-bottom:6px;">💻 온라인으로도 남기고 싶다면? (국민신문고 병행)</strong>
+        <p style="margin:0 0 10px; font-size:14.5px; color:var(--muted);">
+          공고문상 공식 제출 방법은 <strong>방문·우편</strong>이지만, 방문이나 우편이 어려운 분은 국민신문고에서 처리기관을 <strong>'목포시청'</strong>으로 선택해 위 복사한 의견서를 함께 접수해 기록을 남기실 수 있습니다.
+        </p>
+        <a class="btn-link btn-secondary" style="width:100%;" href="https://www.epeople.go.kr" target="_blank" rel="noopener">국민신문고(epeople.go.kr) 열기 ↗</a>
+      </div>
+    </section>
+
+    <footer>
+      참고: 목포시 공고 제2026-1600호 · 「목포시 갈등유발 예상시설 사전고지 조례」<br>
+      정리·제공: <a href="https://www.reportn.co.kr" target="_blank" rel="noopener">취재N (reportn.co.kr)</a>
+    </footer>
+  </div>
+
+  <!-- A4 인쇄 전용 영역 -->
+  <div class="print-only" id="printArea"></div>
+
+  <div class="toast" id="toast">복사되었습니다!</div>
+
+  <script>
+    const CLAUSES = {
+      power: {
+        title: "전력 공급 및 154kV 송전선로·변전소 안전 대책 공개",
+        body: "공고문에 '현재 10MW, 추후 40MW까지 증설 예정'이라고 명시된 만큼, 향후 증설을 포함한 전체 전력 공급 계획과 154kV 지중 송전선로·변전소 연계 현황, 굴착 공사 및 전자파 안전 대책을 주민에게 투명하게 공개하고 검증해 주시기 바랍니다."
+      },
+      notice: {
+        title: "조례 제6조 사전고지 통지 이행 확인 및 주민설명회 개최",
+        body: "「목포시 갈등유발 예상시설 사전고지 조례」 제6조 제1항에 따른 관할 동 주민센터, 반경 500m 이내 300세대 이상 공동주택, 동장·통장 대상 서면 통지가 실제로 빠짐없이 이행되었는지 확인해 주시고, 인근 주민들이 직접 내용을 듣고 질의할 수 있는 주민설명회를 개최해 주시기 바랍니다."
+      },
+      env: {
+        title: "24시간 냉각설비 소음·진동·폐열 등 생활환경 영향 검증",
+        body: "24시간 가동되는 데이터센터 특성상 냉각탑·공조설비·비상발전기의 소음·진동 및 폐열 배출이 인근 주거지역과 생활환경에 미치는 영향에 대한 객관적 검토 자료를 공개하고, 구체적인 저감 대책을 마련해 주시기 바랍니다."
+      },
+      safety: {
+        title: "화재·배터리·비상발전기 및 용수·하수 안전대책 검증",
+        body: "고용량 전력 설비와 배터리, 비상발전기 가동에 따른 화재·폭발 예방 및 소방 대응 계획과 냉각수·상하수 처리 계획을 관련 부서와 함께 철저히 검증하고 그 결과를 공개해 주시기 바랍니다."
+      },
+      process: {
+        title: "인허가 경위 공개 및 조례 제7조 처리 결과 서면 통지 요청",
+        body: "이번 주5동 증축 및 기존 허가·변경 접수 경위를 명확히 설명해 주시고, 제출한 주민 의견의 반영 여부와 처리 결과를 「목포시 갈등유발 예상시설 사전고지 조례」 제7조에 따라 성실히 통지해 주시기 바랍니다."
+      }
+    };
+
+    const $ = (id) => document.getElementById(id);
+
+    function updateDday() {
+      const deadline = new Date("2026-12-16T23:59:59+09:00");
+      const now = new Date();
+      const diff = Math.ceil((deadline - now) / (1000 * 60 * 60 * 24));
+      const badge = $("ddayBadge");
+      if (diff > 0) badge.textContent = `마감 D-${diff} (2026. 12. 16.까지)`;
+      else if (diff === 0) badge.textContent = "오늘 마감 (2026. 12. 16.)";
+      else badge.textContent = "제출 기한 경과 (2026. 12. 16. 마감)";
+    }
+
+    function buildOpinion() {
+      const checked = Array.from(document.querySelectorAll('#topicList input[type="checkbox"]:checked')).map(el => el.value);
+      const name = $("userName").value.trim() || "(성명 기재)";
+      const phone = $("userPhone").value.trim() || "(연락처 기재)";
+      const addr = $("userAddr").value.trim() || "(주소 기재)";
+      const extra = $("userExtra").value.trim();
+
+      const today = new Date();
+      const y = today.getFullYear();
+      const m = String(today.getMonth() + 1).padStart(2, "0");
+      const d = String(today.getDate()).padStart(2, "0");
+
+      const lines = [];
+      lines.push("[주민 의견서]");
+      lines.push("공고명: 목포시 공고 제2026-1600호 (갈등유발 예상시설 사전고지 안내)");
+      lines.push("대상 시설: 방송통신시설(AI 데이터센터) — 전남 목포시 연산동 1239-2 (주5동 증축, 10MW→40MW 증설 예정)");
+      lines.push("수신: 목포시장 (참조: 건축행정과 건축허가팀)");
+      lines.push("");
+      lines.push("1. 제출인 인적사항");
+      lines.push(`- 성명(단체명): ${name}`);
+      lines.push(`- 주소: ${addr}`);
+      lines.push(`- 연락처: ${phone}`);
+      lines.push("");
+      lines.push("2. 의견 요지");
+
+      if (checked.length === 0 && !extra) {
+        lines.push("(위 항목 중 걱정되는 점을 하나 이상 선택하시거나 추가 의견을 적어주세요.)");
+      } else {
+        let idx = 1;
+        checked.forEach((key) => {
+          const item = CLAUSES[key];
+          lines.push(`${idx}) ${item.title}`);
+          lines.push(`   ${item.body}`);
+          idx++;
+        });
+        if (extra) {
+          lines.push(`${idx}) 추가 의견`);
+          lines.push(`   ${extra}`);
+        }
+      }
+
+      lines.push("");
+      lines.push("3. 요청사항");
+      lines.push("「목포시 갈등유발 예상시설 사전고지 조례」 제7조에 따라 위 의견에 대한 검토 및 처리 결과를 제출인에게 통지하여 주시기 바랍니다.");
+      lines.push("");
+      lines.push(`${y}년 ${m}월 ${d}일`);
+      lines.push(`제출인: ${name}  (서명 또는 인)`);
+
+      const result = lines.join("\n");
+      $("previewText").textContent = result;
+      $("printArea").textContent = result;
+      return result;
+    }
+
+    function showToast(msg) {
+      const t = $("toast");
+      t.textContent = msg;
+      t.classList.add("show");
+      setTimeout(() => t.classList.remove("show"), 2000);
+    }
+
+    async function copyText(text, msg) {
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast(msg);
+      } catch {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+        showToast(msg);
+      }
+    }
+
+    document.querySelectorAll('#topicList input, #userName, #userPhone, #userAddr, #userExtra')
+      .forEach(el => el.addEventListener("input", buildOpinion));
+
+    $("copyBtn").addEventListener("click", () => {
+      copyText(buildOpinion(), "의견서 전체가 복사되었습니다!");
+    });
+    $("copyAddrBtn").addEventListener("click", () => {
+      copyText("(58613) 전남 목포시 양을로 203, 목포시청 건축행정과 건축허가팀 (민원동 2층)", "제출처 주소가 복사되었습니다!");
+    });
+    $("printBtn").addEventListener("click", () => {
+      buildOpinion();
+      window.print();
+    });
+
+    updateDday();
+    buildOpinion();
+  </script>
+</body>
+</html>
