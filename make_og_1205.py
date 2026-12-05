@@ -23,7 +23,8 @@ FONT_B = "/workspace/.local/share/fonts/MalgunGothic-Bold.ttf"
 FONT_R = "/workspace/.local/share/fonts/MalgunGothic.ttf"
 
 ROOT = "/workspace"
-OUT = os.path.join(ROOT, "work/muan-airport-budget/reportn-preview/og.png")
+OUT = os.path.join(ROOT, "work/muan-airport-budget/reportn-preview/og-1205-v2.png")
+OUT_ALIAS = os.path.join(ROOT, "work/muan-airport-budget/reportn-preview/og.png")
 
 MAIN_IMG = os.path.join(ROOT, "work/2026-12-04_154kv_media/03_photos_own/대표이미지_현수막_줌크롭.jpg")
 IMG2 = os.path.join(ROOT, "work/2026-12-04_yeongam3_media/01_official_photo/영암군청_전경_공식보도자료.png")
@@ -120,7 +121,7 @@ d.text((M, 90), "취재N", font=f_brand, fill=NAVY)
 bw = d.textlength("취재N", font=f_brand)
 bar_x = M + bw + 18
 d.line([(bar_x, 98), (bar_x, 124)], fill=(205, 211, 220), width=2)
-d.text((bar_x + 18, 98), "단독 보도 모음", font=f_label, fill=(78, 90, 106))
+d.text((bar_x + 18, 98), "단독 기사 링크모음 (7편)", font=f_label, fill=(78, 90, 106))
 
 url = "reportn.co.kr"
 uw = d.textlength(url, font=f_url)
@@ -188,4 +189,6 @@ for i, (title, path, opt) in enumerate(ROWS):
     draw_lines(lines, f_row, TX2, ty, INK, lh)
 
 img.save(OUT, optimize=True)
+img.save(OUT_ALIAS, optimize=True)
 print("saved", OUT, img.size)
+print("saved", OUT_ALIAS, img.size)
