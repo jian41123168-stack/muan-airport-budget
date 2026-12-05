@@ -116,17 +116,17 @@ f_brand = F(FONT_B, 38)
 f_label = F(FONT_B, 24)
 f_url = F(FONT_R, 23)
 
-d.text((M, 80), "취재N", font=f_brand, fill=NAVY)
+d.text((M, 90), "취재N", font=f_brand, fill=NAVY)
 bw = d.textlength("취재N", font=f_brand)
 bar_x = M + bw + 18
-d.line([(bar_x, 88), (bar_x, 114)], fill=(205, 211, 220), width=2)
-d.text((bar_x + 18, 88), "단독 보도 모음", font=f_label, fill=(78, 90, 106))
+d.line([(bar_x, 98), (bar_x, 124)], fill=(205, 211, 220), width=2)
+d.text((bar_x + 18, 98), "단독 보도 모음", font=f_label, fill=(78, 90, 106))
 
 url = "reportn.co.kr"
 uw = d.textlength(url, font=f_url)
-d.text((RIGHT - uw, 90), url, font=f_url, fill=LGREY)
+d.text((RIGHT - uw, 100), url, font=f_url, fill=LGREY)
 
-d.line([(M, 130), (RIGHT, 130)], fill=RULE, width=2)
+d.line([(M, 138), (RIGHT, 138)], fill=RULE, width=2)
 
 # ── 메인 1번 ───────────────────────────────────────────────
 MAIN_W, MAIN_H = 396, 223     # 16:9
@@ -137,16 +137,16 @@ TX = MX + MAIN_W + 34
 TW = RIGHT - TX
 
 f_kick = F(FONT_B, 23)
-d.text((TX, 146), "행정감시", font=f_kick, fill=RED)
+d.text((TX, 156), "행정감시", font=f_kick, fill=RED)
 
 f_main = F(FONT_B, 39)
 main_lines = wrap_smart("목포시가 허가한 ‘데이터센터 선로’…한전 계약은 신안 압해읍", f_main, TW, 4, d)
-y = draw_lines(main_lines, f_main, TX, 188, NAVY, 51)
+y = draw_lines(main_lines, f_main, TX, 196, NAVY, 51)
 
 f_meta = F(FONT_R, 21)
 meta = "목포시·한전·윈드쏠라 확인 · 서면 질의 2026-00537호"
 m_lines = wrap(meta, f_meta, TW, d)
-draw_lines(m_lines[:2], f_meta, TX, 296, GREY, 29)
+draw_lines(m_lines[:2], f_meta, TX, 302, GREY, 29)
 
 d.line([(M, 384), (RIGHT, 384)], fill=RULE, width=2)
 
@@ -157,8 +157,8 @@ ROWS = [
     ("전남광주, 무안공항 예산으로 민간·군공항 이전 홍보…맘카페 배너까지", IMG4, dict(special=True)),
 ]
 
-THUMB = 92
-PITCH = 96
+THUMB = 88
+PITCH = 90
 ROW_Y = 392
 TX2 = M + THUMB + 24
 TW2 = RIGHT - TX2
